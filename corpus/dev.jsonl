@@ -1,0 +1,75 @@
+{"id": "dev-0001", "category": "grammar", "word": "read", "sense": "base", "text": "I usually read on the train.", "start": 10, "end": 14}
+{"id": "dev-0002", "category": "grammar", "word": "read", "sense": "past", "text": "We read it two hours ago.", "start": 3, "end": 7}
+{"id": "dev-0003", "category": "grammar", "word": "live", "sense": "reside", "text": "My cousins live abroad.", "start": 11, "end": 15}
+{"id": "dev-0004", "category": "meaning", "word": "live", "sense": "active", "text": "The feed is live again.", "start": 12, "end": 16}
+{"id": "dev-0005", "category": "meaning", "word": "lead", "sense": "metal", "text": "Test for lead poisoning.", "start": 9, "end": 13}
+{"id": "dev-0006", "category": "meaning", "word": "lead", "sense": "guide", "text": "Our lead engineer agreed.", "start": 4, "end": 8}
+{"id": "dev-0007", "category": "meaning", "word": "wind", "sense": "air", "text": "A wind turbine failed.", "start": 2, "end": 6}
+{"id": "dev-0008", "category": "meaning", "word": "wind", "sense": "turn", "text": "The trails wind around the hill.", "start": 11, "end": 15}
+{"id": "dev-0009", "category": "meaning", "word": "bass", "sense": "fish", "text": "A striped bass surfaced.", "start": 10, "end": 14}
+{"id": "dev-0010", "category": "meaning", "word": "bass", "sense": "music", "text": "The bass line was loud.", "start": 4, "end": 8}
+{"id": "dev-0011", "category": "meaning", "word": "bow", "sense": "bend", "text": "He stood at the bow of the ferry.", "start": 16, "end": 19}
+{"id": "dev-0012", "category": "meaning", "word": "bow", "sense": "arch", "text": "He pulled the bow string.", "start": 14, "end": 17}
+{"id": "dev-0013", "category": "meaning", "word": "tear", "sense": "eye", "text": "A tear fell from her eye.", "start": 2, "end": 6}
+{"id": "dev-0014", "category": "meaning", "word": "tear", "sense": "rip", "text": "Do not tear open the bag.", "start": 7, "end": 11}
+{"id": "dev-0015", "category": "grammar", "word": "wound", "sense": "injury", "text": "Cover the open wound.", "start": 15, "end": 20}
+{"id": "dev-0016", "category": "grammar", "word": "wound", "sense": "wrapped", "text": "String wound around the axle.", "start": 7, "end": 12}
+{"id": "dev-0017", "category": "meaning", "word": "minute", "sense": "time", "text": "Only one minute remains.", "start": 9, "end": 15}
+{"id": "dev-0018", "category": "meaning", "word": "minute", "sense": "tiny", "text": "The scale detects minute differences.", "start": 18, "end": 24}
+{"id": "dev-0019", "category": "grammar", "word": "dove", "sense": "bird", "text": "A mourning dove called.", "start": 11, "end": 15}
+{"id": "dev-0020", "category": "grammar", "word": "dove", "sense": "dived", "text": "The swimmer dove underwater.", "start": 12, "end": 16}
+{"id": "dev-0021", "category": "technical", "word": "record", "sense": "noun", "text": "Lock each record first.", "start": 10, "end": 16}
+{"id": "dev-0022", "category": "technical", "word": "record", "sense": "verb", "text": "The camera will record sound.", "start": 16, "end": 22}
+{"id": "dev-0023", "category": "technical", "word": "project", "sense": "noun", "text": "Build this project now.", "start": 11, "end": 18}
+{"id": "dev-0024", "category": "grammar", "word": "project", "sense": "verb", "text": "I can project the diagram.", "start": 6, "end": 13}
+{"id": "dev-0025", "category": "technical", "word": "object", "sense": "noun", "text": "Copy the object first.", "start": 9, "end": 15}
+{"id": "dev-0026", "category": "grammar", "word": "object", "sense": "verb", "text": "They object on principle.", "start": 5, "end": 11}
+{"id": "dev-0027", "category": "meaning", "word": "reject", "sense": "noun", "text": "Set the reject aside.", "start": 8, "end": 14}
+{"id": "dev-0028", "category": "technical", "word": "reject", "sense": "verb", "text": "You should reject the request.", "start": 11, "end": 17}
+{"id": "dev-0029", "category": "grammar", "word": "present", "sense": "noun", "text": "Her present was handmade.", "start": 4, "end": 11}
+{"id": "dev-0030", "category": "grammar", "word": "present", "sense": "verb", "text": "We will present a proposal.", "start": 8, "end": 15}
+{"id": "dev-0031", "category": "technical", "word": "use", "sense": "noun", "text": "Each use case has tests.", "start": 5, "end": 8}
+{"id": "dev-0032", "category": "technical", "word": "use", "sense": "verb", "text": "You should use a timer.", "start": 11, "end": 14}
+{"id": "dev-0033", "category": "meaning", "word": "close", "sense": "near", "text": "That was a close call.", "start": 11, "end": 16}
+{"id": "dev-0034", "category": "technical", "word": "close", "sense": "shut", "text": "You must close idle files.", "start": 9, "end": 14}
+{"id": "dev-0035", "category": "meaning", "word": "refuse", "sense": "waste", "text": "A refuse bin fell over.", "start": 2, "end": 8}
+{"id": "dev-0036", "category": "meaning", "word": "refuse", "sense": "decline", "text": "We refuse to speculate.", "start": 3, "end": 9}
+{"id": "dev-0037", "category": "technical", "word": "content", "sense": "material", "text": "This content loads slowly.", "start": 5, "end": 12}
+{"id": "dev-0038", "category": "meaning", "word": "content", "sense": "satisfied", "text": "She seems content with the plan.", "start": 10, "end": 17}
+{"id": "dev-0039", "category": "grammar", "word": "separate", "sense": "apart", "text": "Three separate paths remain.", "start": 6, "end": 14}
+{"id": "dev-0040", "category": "grammar", "word": "separate", "sense": "divide", "text": "We can separate these colors.", "start": 7, "end": 15}
+{"id": "dev-0041", "category": "technical", "word": "console", "sense": "noun", "text": "The browser console shows a warning.", "start": 12, "end": 19}
+{"id": "dev-0042", "category": "meaning", "word": "console", "sense": "verb", "text": "They will console the child.", "start": 10, "end": 17}
+{"id": "dev-0043", "category": "technical", "word": "import", "sense": "noun", "text": "This import uses commas.", "start": 5, "end": 11}
+{"id": "dev-0044", "category": "technical", "word": "import", "sense": "verb", "text": "You can import a backup.", "start": 8, "end": 14}
+{"id": "dev-0045", "category": "technical", "word": "export", "sense": "noun", "text": "Every export needs a name.", "start": 6, "end": 12}
+{"id": "dev-0046", "category": "technical", "word": "export", "sense": "verb", "text": "Please export your notes.", "start": 7, "end": 13}
+{"id": "dev-0047", "category": "technical", "word": "attribute", "sense": "noun", "text": "This attribute has a value.", "start": 5, "end": 14}
+{"id": "dev-0048", "category": "grammar", "word": "attribute", "sense": "verb", "text": "We attribute the delay to snow.", "start": 3, "end": 12}
+{"id": "dev-0049", "category": "technical", "word": "contract", "sense": "noun", "text": "Review this contract carefully.", "start": 12, "end": 20}
+{"id": "dev-0050", "category": "meaning", "word": "contract", "sense": "verb", "text": "They contract during cooling.", "start": 5, "end": 13}
+{"id": "dev-0051", "category": "grammar", "word": "permit", "sense": "noun", "text": "We need a permit.", "start": 10, "end": 16}
+{"id": "dev-0052", "category": "technical", "word": "permit", "sense": "verb", "text": "The rules should permit this.", "start": 17, "end": 23}
+{"id": "dev-0053", "category": "technical", "word": "cache", "sense": "storage", "text": "When does the cache expire?", "start": 14, "end": 19}
+{"id": "dev-0054", "category": "technical", "word": "queue", "sense": "line", "text": "Put this message on the queue.", "start": 24, "end": 29}
+{"id": "dev-0055", "category": "technical", "word": "kernel", "sense": "core", "text": "Reboot after the kernel update.", "start": 17, "end": 23}
+{"id": "dev-0056", "category": "technical", "word": "schema", "sense": "structure", "text": "Generate a schema from the file.", "start": 11, "end": 17}
+{"id": "dev-0057", "category": "technical", "word": "daemon", "sense": "service", "text": "A background daemon checks mail.", "start": 13, "end": 19}
+{"id": "dev-0058", "category": "technical", "word": "router", "sense": "network", "text": "The broadband router needs power.", "start": 14, "end": 20}
+{"id": "dev-0059", "category": "meaning", "word": "router", "sense": "tool", "text": "She used a router on plywood.", "start": 11, "end": 17}
+{"id": "dev-0060", "category": "context", "word": "read", "sense": "base", "text": "I read the minutes.", "start": 2, "end": 6, "following": "This is my routine every night."}
+{"id": "dev-0061", "category": "context", "word": "read", "sense": "past", "text": "I read the minutes.", "start": 2, "end": 6, "following": "The session ended yesterday."}
+{"id": "dev-0062", "category": "context", "word": "bass", "sense": "fish", "text": "They brought the bass home.", "start": 17, "end": 21, "previous": "The anglers returned at noon."}
+{"id": "dev-0063", "category": "context", "word": "bass", "sense": "music", "text": "They brought the bass home.", "start": 17, "end": 21, "previous": "The rehearsal ended late."}
+{"id": "dev-0064", "category": "context", "word": "lead", "sense": "metal", "text": "They inspected the lead.", "start": 19, "end": 23, "following": "A toxic substance had spilled."}
+{"id": "dev-0065", "category": "context", "word": "lead", "sense": "guide", "text": "They inspected the lead.", "start": 19, "end": 23, "following": "The detective received a tip."}
+{"id": "dev-0066", "category": "context", "word": "bow", "sense": "arch", "text": "I saw her bow.", "start": 10, "end": 13, "previous": "She was carrying arrows."}
+{"id": "dev-0067", "category": "context", "word": "bow", "sense": "bend", "text": "I saw her bow.", "start": 10, "end": 13, "previous": "The curtain call began."}
+{"id": "dev-0068", "category": "context", "word": "router", "sense": "network", "text": "They borrowed a router.", "start": 16, "end": 22, "following": "The modem needed a network connection."}
+{"id": "dev-0069", "category": "context", "word": "router", "sense": "tool", "text": "They borrowed a router.", "start": 16, "end": 22, "following": "A cabinetmaker needed to trim wood."}
+{"id": "dev-0070", "category": "technical", "word": "live", "sense": "active", "text": "Join a live session now.", "start": 7, "end": 11}
+{"id": "dev-0071", "category": "technical", "word": "live", "sense": "active", "text": "The next live session starts at noon.", "start": 9, "end": 13}
+{"id": "dev-0072", "category": "meaning", "word": "record", "sense": "noun", "text": "That record label went bankrupt.", "start": 5, "end": 11}
+{"id": "dev-0073", "category": "meaning", "word": "record", "sense": "noun", "text": "Our record label expanded overseas.", "start": 4, "end": 10}
+{"id": "dev-0074", "category": "technical", "word": "read", "sense": "base", "text": "This disk is read only.", "start": 13, "end": 17}
+{"id": "dev-0075", "category": "technical", "word": "read", "sense": "base", "text": "They have read access.", "start": 10, "end": 14}

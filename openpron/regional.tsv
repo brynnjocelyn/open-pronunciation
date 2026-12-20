@@ -1,0 +1,41 @@
+feature	choice	word	ipa	arpabet	misaki	espeak
+pin-pen	distinct	pin	pɪn	P IH1 N	pˈɪn	p'In
+pin-pen	distinct	pen	pɛn	P EH1 N	pˈɛn	p'En
+pin-pen	distinct	tin	tɪn	T IH1 N	tˈɪn	t'In
+pin-pen	distinct	ten	tɛn	T EH1 N	tˈɛn	t'En
+pin-pen	distinct	him	hɪm	HH IH1 M	hˈɪm	h'Im
+pin-pen	distinct	hem	hɛm	HH EH1 M	hˈɛm	h'Em
+pin-pen	merged	pin	pɪn	P IH1 N	pˈɪn	p'In
+pin-pen	merged	pen	pɪn	P IH1 N	pˈɪn	p'In
+pin-pen	merged	tin	tɪn	T IH1 N	tˈɪn	t'In
+pin-pen	merged	ten	tɪn	T IH1 N	tˈɪn	t'In
+pin-pen	merged	him	hɪm	HH IH1 M	hˈɪm	h'Im
+pin-pen	merged	hem	hɪm	HH IH1 M	hˈɪm	h'Im
+cot-caught	distinct	cot	kɑt	K AA1 T	kˈɑt	k'0t
+cot-caught	distinct	caught	kɔt	K AO1 T	kˈɔt	k'O:t
+cot-caught	distinct	stock	stɑk	S T AA1 K	stˈɑk	st'0k
+cot-caught	distinct	stalk	stɔk	S T AO1 K	stˈɔk	st'O:k
+cot-caught	distinct	don	dɑn	D AA1 N	dˈɑn	d'0n
+cot-caught	distinct	dawn	dɔn	D AO1 N	dˈɔn	d'O:n
+cot-caught	merged	cot	kɑt	K AA1 T	kˈɑt	k'0t
+cot-caught	merged	caught	kɑt	K AA1 T	kˈɑt	k'0t
+cot-caught	merged	stock	stɑk	S T AA1 K	stˈɑk	st'0k
+cot-caught	merged	stalk	stɑk	S T AA1 K	stˈɑk	st'0k
+cot-caught	merged	don	dɑn	D AA1 N	dˈɑn	d'0n
+cot-caught	merged	dawn	dɑn	D AA1 N	dˈɑn	d'0n
+aunt	ant	aunt	ænt	AE1 N T	ˈænt	'ant
+aunt	ahnt	aunt	ɑnt	AA1 N T	ˈɑnt	'0nt
+postvocalic-r	retained	car	kɑɹ	K AA1 R	kˈɑɹ	k'A:r
+postvocalic-r	retained	far	fɑɹ	F AA1 R	fˈɑɹ	f'A:r
+postvocalic-r	retained	bar	bɑɹ	B AA1 R	bˈɑɹ	b'A:r
+postvocalic-r	retained	star	stɑɹ	S T AA1 R	stˈɑɹ	st'A:r
+postvocalic-r	retained	park	pɑɹk	P AA1 R K	pˈɑɹk	p'A:rk
+postvocalic-r	retained	start	stɑɹt	S T AA1 R T	stˈɑɹt	st'A:rt
+postvocalic-r	retained	hard	hɑɹd	HH AA1 R D	hˈɑɹd	h'A:rd
+postvocalic-r	linking	car	kɑː	K AA1	kˈɑ	k'A:
+postvocalic-r	linking	far	fɑː	F AA1	fˈɑ	f'A:
+postvocalic-r	linking	bar	bɑː	B AA1	bˈɑ	b'A:
+postvocalic-r	linking	star	stɑː	S T AA1	stˈɑ	st'A:
+postvocalic-r	linking	park	pɑːk	P AA1 K	pˈɑk	p'A:k
+postvocalic-r	linking	start	stɑːt	S T AA1 T	stˈɑt	st'A:t
+postvocalic-r	linking	hard	hɑːd	HH AA1 D	hˈɑd	h'A:d

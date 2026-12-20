@@ -1,0 +1,75 @@
+{"id": "test-0001", "category": "grammar", "word": "read", "sense": "base", "text": "They can read the subtitles.", "start": 9, "end": 13}
+{"id": "test-0002", "category": "grammar", "word": "read", "sense": "past", "text": "I had already read the letter.", "start": 14, "end": 18}
+{"id": "test-0003", "category": "grammar", "word": "live", "sense": "reside", "text": "Can orchids live in shade?", "start": 12, "end": 16}
+{"id": "test-0004", "category": "meaning", "word": "live", "sense": "active", "text": "That was a live performance.", "start": 11, "end": 15}
+{"id": "test-0005", "category": "meaning", "word": "lead", "sense": "metal", "text": "Workers removed the lead pipes.", "start": 20, "end": 24}
+{"id": "test-0006", "category": "meaning", "word": "lead", "sense": "guide", "text": "Please lead the next hike.", "start": 7, "end": 11}
+{"id": "test-0007", "category": "meaning", "word": "wind", "sense": "air", "text": "They measured wind speed.", "start": 14, "end": 18}
+{"id": "test-0008", "category": "meaning", "word": "wind", "sense": "turn", "text": "Please wind the cable carefully.", "start": 7, "end": 11}
+{"id": "test-0009", "category": "meaning", "word": "bass", "sense": "fish", "text": "They released a smallmouth bass.", "start": 27, "end": 31}
+{"id": "test-0010", "category": "meaning", "word": "bass", "sense": "music", "text": "A double bass stood nearby.", "start": 9, "end": 13}
+{"id": "test-0011", "category": "meaning", "word": "bow", "sense": "bend", "text": "The players take a bow.", "start": 19, "end": 22}
+{"id": "test-0012", "category": "meaning", "word": "bow", "sense": "arch", "text": "She tied a blue bow.", "start": 16, "end": 19}
+{"id": "test-0013", "category": "meaning", "word": "tear", "sense": "eye", "text": "A tear trickled down his cheek.", "start": 2, "end": 6}
+{"id": "test-0014", "category": "meaning", "word": "tear", "sense": "rip", "text": "The crowd will tear down the fence.", "start": 15, "end": 19}
+{"id": "test-0015", "category": "grammar", "word": "wound", "sense": "injury", "text": "The clinic offers wound care.", "start": 18, "end": 23}
+{"id": "test-0016", "category": "grammar", "word": "wound", "sense": "wrapped", "text": "We wound down the window.", "start": 3, "end": 8}
+{"id": "test-0017", "category": "meaning", "word": "minute", "sense": "time", "text": "I paused for a minute.", "start": 15, "end": 21}
+{"id": "test-0018", "category": "meaning", "word": "minute", "sense": "tiny", "text": "Only minute quantities survived.", "start": 5, "end": 11}
+{"id": "test-0019", "category": "grammar", "word": "dove", "sense": "bird", "text": "The dove cooed all morning.", "start": 4, "end": 8}
+{"id": "test-0020", "category": "grammar", "word": "dove", "sense": "dived", "text": "The bird dove into the bay.", "start": 9, "end": 13}
+{"id": "test-0021", "category": "technical", "word": "record", "sense": "noun", "text": "Save the record locally.", "start": 9, "end": 15}
+{"id": "test-0022", "category": "technical", "word": "record", "sense": "verb", "text": "They record the results automatically.", "start": 5, "end": 11}
+{"id": "test-0023", "category": "technical", "word": "project", "sense": "noun", "text": "Every project needs documentation.", "start": 6, "end": 13}
+{"id": "test-0024", "category": "grammar", "word": "project", "sense": "verb", "text": "Please project the next slide.", "start": 7, "end": 14}
+{"id": "test-0025", "category": "technical", "word": "object", "sense": "noun", "text": "Inspect each object separately.", "start": 13, "end": 19}
+{"id": "test-0026", "category": "grammar", "word": "object", "sense": "verb", "text": "We must object in writing.", "start": 8, "end": 14}
+{"id": "test-0027", "category": "meaning", "word": "reject", "sense": "noun", "text": "They marked it as a reject.", "start": 20, "end": 26}
+{"id": "test-0028", "category": "technical", "word": "reject", "sense": "verb", "text": "They reject unsigned updates.", "start": 5, "end": 11}
+{"id": "test-0029", "category": "grammar", "word": "present", "sense": "noun", "text": "I wrapped the present myself.", "start": 14, "end": 21}
+{"id": "test-0030", "category": "grammar", "word": "present", "sense": "verb", "text": "Can you present the award?", "start": 8, "end": 15}
+{"id": "test-0031", "category": "technical", "word": "use", "sense": "noun", "text": "This use of recursion works.", "start": 5, "end": 8}
+{"id": "test-0032", "category": "technical", "word": "use", "sense": "verb", "text": "We use local storage.", "start": 3, "end": 6}
+{"id": "test-0033", "category": "meaning", "word": "close", "sense": "near", "text": "We stayed close to shore.", "start": 10, "end": 15}
+{"id": "test-0034", "category": "technical", "word": "close", "sense": "shut", "text": "The script will close all windows.", "start": 16, "end": 21}
+{"id": "test-0035", "category": "meaning", "word": "refuse", "sense": "waste", "text": "The city handles refuse disposal.", "start": 17, "end": 23}
+{"id": "test-0036", "category": "meaning", "word": "refuse", "sense": "decline", "text": "You may refuse to answer.", "start": 8, "end": 14}
+{"id": "test-0037", "category": "technical", "word": "content", "sense": "material", "text": "Review the content before publication.", "start": 11, "end": 18}
+{"id": "test-0038", "category": "meaning", "word": "content", "sense": "satisfied", "text": "We are content with less.", "start": 7, "end": 14}
+{"id": "test-0039", "category": "grammar", "word": "separate", "sense": "apart", "text": "Many separate studies agree.", "start": 5, "end": 13}
+{"id": "test-0040", "category": "grammar", "word": "separate", "sense": "divide", "text": "The tool will separate them.", "start": 14, "end": 22}
+{"id": "test-0041", "category": "technical", "word": "console", "sense": "noun", "text": "Type this into the console.", "start": 19, "end": 26}
+{"id": "test-0042", "category": "meaning", "word": "console", "sense": "verb", "text": "Please console the family.", "start": 7, "end": 14}
+{"id": "test-0043", "category": "technical", "word": "import", "sense": "noun", "text": "An import statement is missing.", "start": 3, "end": 9}
+{"id": "test-0044", "category": "technical", "word": "import", "sense": "verb", "text": "They import files in batches.", "start": 5, "end": 11}
+{"id": "test-0045", "category": "technical", "word": "export", "sense": "noun", "text": "This export contains headers.", "start": 5, "end": 11}
+{"id": "test-0046", "category": "technical", "word": "export", "sense": "verb", "text": "We can export the graph.", "start": 7, "end": 13}
+{"id": "test-0047", "category": "technical", "word": "attribute", "sense": "noun", "text": "Remove the HTML attribute.", "start": 16, "end": 25}
+{"id": "test-0048", "category": "grammar", "word": "attribute", "sense": "verb", "text": "You might attribute this to chance.", "start": 10, "end": 19}
+{"id": "test-0049", "category": "technical", "word": "contract", "sense": "noun", "text": "A contract protects both parties.", "start": 2, "end": 10}
+{"id": "test-0050", "category": "meaning", "word": "contract", "sense": "verb", "text": "The fibers may contract rapidly.", "start": 15, "end": 23}
+{"id": "test-0051", "category": "grammar", "word": "permit", "sense": "noun", "text": "Renew this permit online.", "start": 11, "end": 17}
+{"id": "test-0052", "category": "technical", "word": "permit", "sense": "verb", "text": "I permit anonymous access.", "start": 2, "end": 8}
+{"id": "test-0053", "category": "technical", "word": "cache", "sense": "storage", "text": "This cache holds thumbnails.", "start": 5, "end": 10}
+{"id": "test-0054", "category": "technical", "word": "queue", "sense": "line", "text": "A worker checks the queue.", "start": 20, "end": 25}
+{"id": "test-0055", "category": "technical", "word": "kernel", "sense": "core", "text": "A kernel module failed.", "start": 2, "end": 8}
+{"id": "test-0056", "category": "technical", "word": "schema", "sense": "structure", "text": "This schema requires dates.", "start": 5, "end": 11}
+{"id": "test-0057", "category": "technical", "word": "daemon", "sense": "service", "text": "Restart the daemon after editing.", "start": 12, "end": 18}
+{"id": "test-0058", "category": "technical", "word": "router", "sense": "network", "text": "Our internet router failed.", "start": 13, "end": 19}
+{"id": "test-0059", "category": "meaning", "word": "router", "sense": "tool", "text": "The woodworking router is noisy.", "start": 16, "end": 22}
+{"id": "test-0060", "category": "context", "word": "read", "sense": "base", "text": "I read the review.", "start": 2, "end": 6, "previous": "My workday starts like this every morning."}
+{"id": "test-0061", "category": "context", "word": "read", "sense": "past", "text": "I read the review.", "start": 2, "end": 6, "previous": "I finished this job last week."}
+{"id": "test-0062", "category": "context", "word": "bass", "sense": "fish", "text": "I found the bass.", "start": 12, "end": 16, "following": "The lake was full of hungry fish."}
+{"id": "test-0063", "category": "context", "word": "bass", "sense": "music", "text": "I found the bass.", "start": 12, "end": 16, "following": "The musician had lost an instrument."}
+{"id": "test-0064", "category": "context", "word": "lead", "sense": "metal", "text": "The team tracked the lead.", "start": 21, "end": 25, "previous": "The source of the toxic metal was unknown."}
+{"id": "test-0065", "category": "context", "word": "lead", "sense": "guide", "text": "The team tracked the lead.", "start": 21, "end": 25, "previous": "A detective shared an anonymous tip."}
+{"id": "test-0066", "category": "context", "word": "bow", "sense": "arch", "text": "We saw the bow.", "start": 11, "end": 14, "following": "A gift was wrapped with a ribbon."}
+{"id": "test-0067", "category": "context", "word": "bow", "sense": "bend", "text": "We saw the bow.", "start": 11, "end": 14, "following": "A ship appeared through the fog."}
+{"id": "test-0068", "category": "context", "word": "tear", "sense": "eye", "text": "I could see a tear.", "start": 14, "end": 18, "previous": "She was crying softly."}
+{"id": "test-0069", "category": "context", "word": "tear", "sense": "rip", "text": "I could see a tear.", "start": 14, "end": 18, "previous": "The cloth had split."}
+{"id": "test-0070", "category": "context", "word": "router", "sense": "network", "text": "I picked up the router.", "start": 16, "end": 22, "following": "My network connection was down."}
+{"id": "test-0071", "category": "context", "word": "router", "sense": "tool", "text": "I picked up the router.", "start": 16, "end": 22, "following": "I was shaping wood for a shelf."}
+{"id": "test-0072", "category": "technical", "word": "live", "sense": "active", "text": "Our live session starts on Monday.", "start": 4, "end": 8}
+{"id": "test-0073", "category": "meaning", "word": "record", "sense": "noun", "text": "Another record label signed them.", "start": 8, "end": 14}
+{"id": "test-0074", "category": "technical", "word": "read", "sense": "base", "text": "We require read access.", "start": 11, "end": 15}
+{"id": "test-0075", "category": "technical", "word": "read", "sense": "base", "text": "Mount the volume in read-only mode.", "start": 20, "end": 24}

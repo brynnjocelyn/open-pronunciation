@@ -1,0 +1,93 @@
+{"word": "read", "sense": "base", "text": "Please read the contract.", "start": 7, "end": 11}
+{"word": "read", "sense": "past", "text": "I read the contract yesterday.", "start": 2, "end": 6}
+{"word": "read", "sense": "past", "text": "They’ve read the notice.", "start": 8, "end": 12}
+{"word": "read", "sense": "base", "text": "It’s a read-only folder.", "start": 7, "end": 11}
+{"word": "read", "sense": "base", "text": "The editor has read access.", "start": 15, "end": 19}
+{"word": "read", "sense": "base", "text": "The mount is read only.", "start": 13, "end": 17}
+{"word": "read", "sense": "base", "text": "I couldn't read the map yesterday.", "start": 11, "end": 15}
+{"word": "read", "sense": "past", "text": "I read it only once last night.", "start": 2, "end": 6}
+{"word": "read", "sense": "base", "text": "I read the paper.", "start": 2, "end": 6, "previous": "It's my routine every morning."}
+{"word": "read", "sense": "past", "text": "I read the paper.", "start": 2, "end": 6, "previous": "Here is what happened yesterday."}
+{"word": "read", "sense": "base", "text": "I read it.", "start": 2, "end": 6, "following": "I do that every day."}
+{"word": "read", "sense": "past", "text": "I read it.", "start": 2, "end": 6, "following": "That was yesterday."}
+{"word": "read", "sense": null, "text": "I read it.", "start": 2, "end": 6}
+{"word": "read", "sense": null, "text": "I read it.", "start": 2, "end": 6, "previous": "That happened yesterday.", "following": "I do that every morning."}
+{"word": "live", "sense": "reside", "text": "Where do you live?", "start": 13, "end": 17}
+{"word": "live", "sense": "active", "text": "The site will go live in twenty minutes.", "start": 17, "end": 21}
+{"word": "live", "sense": "reside", "text": "They live here.", "start": 5, "end": 9}
+{"word": "live", "sense": "active", "text": "We watched a live concert.", "start": 13, "end": 17}
+{"word": "live", "sense": "active", "text": "The go-live date shifted.", "start": 7, "end": 11}
+{"word": "live", "sense": "reside", "text": "How long can they live?", "start": 18, "end": 22}
+{"word": "live", "sense": null, "text": "Live.", "start": 0, "end": 4}
+{"word": "lead", "sense": "metal", "text": "A test detected lead paint.", "start": 16, "end": 20}
+{"word": "lead", "sense": "guide", "text": "She is our lead engineer.", "start": 11, "end": 15}
+{"word": "lead", "sense": "metal", "text": "They examined the lead.", "start": 18, "end": 22, "previous": "The sample was toxic."}
+{"word": "lead", "sense": "guide", "text": "They examined the lead.", "start": 18, "end": 22, "previous": "The detective reviewed the clues."}
+{"word": "wind", "sense": "air", "text": "A cold wind rose.", "start": 7, "end": 11}
+{"word": "wind", "sense": "turn", "text": "Please wind the clock.", "start": 7, "end": 11}
+{"word": "bass", "sense": "fish", "text": "A striped bass surfaced.", "start": 10, "end": 14}
+{"word": "bass", "sense": "music", "text": "They need a bass player.", "start": 12, "end": 16}
+{"word": "bass", "sense": "fish", "text": "I saw the bass.", "start": 10, "end": 14, "previous": "We were fishing."}
+{"word": "bass", "sense": "music", "text": "I saw the bass.", "start": 10, "end": 14, "previous": "The band began to play."}
+{"word": "bass", "sense": "fish", "text": "I saw the bass.", "start": 10, "end": 14, "following": "The angler let it go."}
+{"word": "bass", "sense": "music", "text": "I saw the bass.", "start": 10, "end": 14, "following": "The orchestra was warming up."}
+{"word": "bass", "sense": null, "text": "I saw the bass.", "start": 10, "end": 14}
+{"word": "bass", "sense": null, "text": "I saw the bass.", "start": 10, "end": 14, "previous": "The band went fishing."}
+{"word": "bow", "sense": "arch", "text": "He wore a bow tie.", "start": 10, "end": 13}
+{"word": "bow", "sense": "bend", "text": "Take a bow.", "start": 7, "end": 10}
+{"word": "bow", "sense": "arch", "text": "She held the bow.", "start": 13, "end": 16, "previous": "The archer stood still."}
+{"word": "bow", "sense": "bend", "text": "She held the bow.", "start": 13, "end": 16, "previous": "The applause went on."}
+{"word": "tear", "sense": "eye", "text": "A tear rolled down.", "start": 2, "end": 6}
+{"word": "tear", "sense": "rip", "text": "Please tear the paper.", "start": 7, "end": 11}
+{"word": "wound", "sense": "injury", "text": "The wound healed.", "start": 4, "end": 9}
+{"word": "wound", "sense": "wrapped", "text": "The path wound around the lake.", "start": 9, "end": 14}
+{"word": "minute", "sense": "time", "text": "Wait a minute.", "start": 7, "end": 13}
+{"word": "minute", "sense": "tiny", "text": "She found minute traces of salt.", "start": 10, "end": 16}
+{"word": "dove", "sense": "bird", "text": "A white dove landed.", "start": 8, "end": 12}
+{"word": "dove", "sense": "dived", "text": "He dove into the pool.", "start": 3, "end": 7}
+{"word": "record", "sense": "noun", "text": "Play the record.", "start": 9, "end": 15}
+{"word": "record", "sense": "verb", "text": "We record every game.", "start": 3, "end": 9}
+{"word": "project", "sense": "noun", "text": "The project began in May.", "start": 4, "end": 11}
+{"word": "project", "sense": "verb", "text": "We project a profit.", "start": 3, "end": 10}
+{"word": "object", "sense": "noun", "text": "Describe this object.", "start": 14, "end": 20}
+{"word": "object", "sense": "verb", "text": "I object to the delay.", "start": 2, "end": 8}
+{"word": "reject", "sense": "noun", "text": "She picked a reject.", "start": 13, "end": 19}
+{"word": "reject", "sense": "verb", "text": "We reject damaged parts.", "start": 3, "end": 9}
+{"word": "present", "sense": "noun", "text": "Wrap the present.", "start": 9, "end": 16}
+{"word": "present", "sense": "verb", "text": "Please present your results.", "start": 7, "end": 14}
+{"word": "use", "sense": "noun", "text": "This use case matters.", "start": 5, "end": 8}
+{"word": "use", "sense": "verb", "text": "They use cases for storage.", "start": 5, "end": 8}
+{"word": "close", "sense": "near", "text": "The shop is close to home.", "start": 12, "end": 17}
+{"word": "close", "sense": "shut", "text": "Please close the gate.", "start": 7, "end": 12}
+{"word": "refuse", "sense": "waste", "text": "The refuse truck arrived.", "start": 4, "end": 10}
+{"word": "refuse", "sense": "decline", "text": "I refuse to leave.", "start": 2, "end": 8}
+{"word": "content", "sense": "material", "text": "The content changed.", "start": 4, "end": 11}
+{"word": "content", "sense": "satisfied", "text": "I'm content with the outcome.", "start": 4, "end": 11}
+{"word": "separate", "sense": "apart", "text": "They took two separate rooms.", "start": 14, "end": 22}
+{"word": "separate", "sense": "divide", "text": "Please separate the tickets.", "start": 7, "end": 15}
+{"word": "read", "sense": "past", "text": "Messages are often read late.", "start": 19, "end": 23}
+{"word": "read", "sense": "base", "text": "I often read aloud.", "start": 8, "end": 12}
+{"word": "read", "sense": "past", "text": "The letters have never been read.", "start": 28, "end": 32}
+{"word": "read", "sense": "base", "text": "Our files are read-only.", "start": 14, "end": 18}
+{"word": "live", "sense": "reside", "text": "We did not live nearby.", "start": 11, "end": 15}
+{"word": "live", "sense": "active", "text": "I enjoy live performances.", "start": 8, "end": 12}
+{"word": "read", "sense": "base", "text": "You should never read in the dark.", "start": 17, "end": 21}
+{"word": "console", "sense": "noun", "text": "Check the debug console.", "start": 16, "end": 23}
+{"word": "console", "sense": "verb", "text": "We tried to console him.", "start": 12, "end": 19}
+{"word": "import", "sense": "noun", "text": "An import failed last night.", "start": 3, "end": 9}
+{"word": "import", "sense": "verb", "text": "Please import the module.", "start": 7, "end": 13}
+{"word": "export", "sense": "noun", "text": "The export is complete.", "start": 4, "end": 10}
+{"word": "export", "sense": "verb", "text": "They export metrics daily.", "start": 5, "end": 11}
+{"word": "attribute", "sense": "noun", "text": "Add an attribute here.", "start": 7, "end": 16}
+{"word": "attribute", "sense": "verb", "text": "I attribute it to luck.", "start": 2, "end": 11}
+{"word": "contract", "sense": "noun", "text": "The contract defines each endpoint.", "start": 4, "end": 12}
+{"word": "contract", "sense": "verb", "text": "The muscles will contract.", "start": 17, "end": 25}
+{"word": "permit", "sense": "noun", "text": "Show your permit please.", "start": 10, "end": 16}
+{"word": "permit", "sense": "verb", "text": "We permit only local traffic.", "start": 3, "end": 9}
+{"word": "cache", "sense": "storage", "text": "Clear the cache before testing.", "start": 10, "end": 15}
+{"word": "queue", "sense": "line", "text": "The queue has five tasks.", "start": 4, "end": 9}
+{"word": "kernel", "sense": "core", "text": "Install the new kernel.", "start": 16, "end": 22}
+{"word": "schema", "sense": "structure", "text": "Check the database schema.", "start": 19, "end": 25}
+{"word": "daemon", "sense": "service", "text": "The daemon starts on boot.", "start": 4, "end": 10}
+{"word": "router", "sense": "network", "text": "Reset the wireless router.", "start": 19, "end": 25}
+{"word": "router", "sense": "tool", "text": "Hold the plunge router firmly.", "start": 16, "end": 22}

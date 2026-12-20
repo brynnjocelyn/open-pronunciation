@@ -1,0 +1,13 @@
+id	group	target	prompt
+R01	pause	car	I forgot the car.
+R02	consonant	car	Bring the car keys.
+R03	vowel	car	The car alarm rang.
+R04	vowel	car	The car is outside.
+R05	consonant	far	How far can we walk?
+R06	vowel	far	Is that far enough?
+R07	pause	star	I saw a star.
+R08	vowel	star	There is a star above us.
+R09	internal	park	Please park by the gate.
+R10	internal	hard	It was hard to tell.
+R11	internal	start	Where should we start today?
+R12	onset	rain	The rain stopped at noon.

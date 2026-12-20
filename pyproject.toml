@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openpron"
+version = "0.2.0a1"
+description = "Offline pronunciation selection for English voice and training pipelines"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+openpron = "openpron.__main__:main"
+
+[tool.setuptools]
+packages = ["openpron"]
+
+[tool.setuptools.package-data]
+openpron = ["*.json","*.tsv"]

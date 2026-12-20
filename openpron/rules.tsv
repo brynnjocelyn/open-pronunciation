@@ -1,0 +1,105 @@
+id	scope	cues
+read.base.modal	left	$modal $do to please let's $modal_$adverb $do_$adverb
+read.base.permission	frame	has_@_access have_@_access grant_@_access with_@_access need_@_access needs_@_access
+read.base.mode	frame	is_@_only was_@_only are_@_only were_@_only
+read.past.perfect	left	$have $have_$adverb $have_$adverb_$adverb
+read.past.passive	left	$be $be_$adverb $be_$adverb_$adverb
+read.base.hyphen	frame	@_-_only @_-_write @_-_me
+read.past.time	clause	yesterday earlier last_week last_night
+read.base.habit	clause	daily regularly often usually every_day every_morning every_night
+read.past.retrospect	adjacent	yesterday previously last_night last_week
+read.base.routine	adjacent	daily routinely habitually every_day every_morning every_night
+live.reside.subject	left	i you we they people families residents birds children
+live.reside.aux	left	$modal $do $modal_$adverb $do_$adverb
+live.reside.location	right	here there abroad nearby together alone
+live.active.broadcast	right	$broadcast broadcasts streams shows events concerts feeds servers demos performances albums recordings music data updates coverage audience tv video chat
+live.active.state	left	go goes went going gone is are was were now watch watched broadcast entirely
+live.active.compound	left	go_-
+lead.metal.material	right	paint poisoning pipes pipe oxide exposure dust acid -_acid
+lead.metal.element	left	molten metallic toxic
+lead.guide.role	right	singer actor developer engineer role guitarist vocalist author designer researcher
+lead.guide.action	left	will can could may might should would please
+lead.metal.context	adjacent	smelted toxic smelter
+lead.guide.context	adjacent	detective investigation clues
+wind.air.weather	left	the cold strong light heavy fierce gentle
+wind.air.force	right	blew blows speed turbine turbines farm power gust
+wind.turn.action	left	to will can could please
+wind.turn.wrap	right	up down around
+bass.fish.species	left	striped largemouth smallmouth sea
+bass.music.instrument	right	guitar player line drum clef solo
+bass.music.play	left	plays played playing double electric
+bass.fish.water	adjacent	fishing angler anglers lake pond caught aquarium
+bass.music.sound	adjacent	orchestra band rehearsal concert musician
+bow.arch.knot	right	tie arrow string
+bow.arch.weapon	left	longbow hunting wooden
+bow.bend.gesture	left	take_a took_a please must
+bow.bend.direction	right	down before
+bow.arch.context	adjacent	archer archery quiver ribbon arrows
+bow.bend.context	adjacent	applause curtain ship sailor
+tear.eye.motion	right	rolled trickled fell slid
+tear.eye.context	adjacent	crying wept cheek
+tear.rip.damage	left	to will can could please
+tear.rip.apart	right	apart down open
+wound.wrapped.motion	right	around up down through
+wound.injury.treatment	left	open deep gunshot stab
+wound.injury.heal	right	healed healing care dressing
+minute.time.duration	left	a one each every per another last next
+minute.time.compound	right	-_long
+minute.tiny.scale	right	details particles quantities amounts traces differences
+dove.bird.kind	left	white mourning turtle
+dove.bird.flight	right	flew cooed
+dove.dived.motion	right	into under underwater
+record.noun.determiner	left	a the this that each every my our your his her their world
+project.noun.determiner	left	a the this that each every my our your his her their
+object.noun.determiner	left	an the this that each every my our your his her their
+present.noun.determiner	left	a the this my our your his her their at
+reject.noun.determiner	left	a the another
+use.noun.determiner	left	a the this each every my our your his her their in for
+use.noun.purpose	right	of
+use.verb.employ	left	i we they you can could must will would should please to
+record.verb.capture	left	i we they you can could must will would should please to
+project.verb.display	left	i we they you can could must will would should please to
+object.verb.disagree	left	i we they you can could must will would should please
+present.verb.show	left	i we they you can could must will would should please to
+reject.verb.decline	left	i we they you can could must will would should please to
+close.near.distance	right	to by friend friends relative relatives call
+close.shut.action	left	please must will should can could
+close.shut.target	right	the this your all
+refuse.waste.collection	right	collection disposal truck bin
+refuse.decline.action	right	to
+content.material.subject	right	creators creator management type types
+content.material.article	left	the this its digital written
+content.satisfied.state	right	with
+separate.apart.distinct	left	a two three several many
+separate.divide.action	left	please should must will can could
+separate.divide.target	right	the them these
+console.noun.determiner	left	$determiner
+console.verb.action	left	$modal $subject please to
+import.noun.determiner	left	$determiner
+import.verb.action	left	$modal $subject please to
+export.noun.determiner	left	$determiner
+export.verb.action	left	$modal $subject please to
+attribute.noun.determiner	left	$determiner
+attribute.verb.action	left	$modal $subject please to
+contract.noun.determiner	left	$determiner
+contract.verb.action	left	$modal $subject please to
+permit.noun.determiner	left	$determiner
+permit.verb.action	left	$modal $subject please to
+console.noun.technical	left	debug game serial browser developer
+attribute.noun.technical	left	html xml data
+import.noun.technical	right	job statement pipeline
+export.noun.technical	right	job format pipeline
+router.network.equipment	left	wireless network internet broadband ethernet
+router.network.traffic	clause	network wifi packets subnet modem
+router.tool.workshop	left	plunge woodworking handheld
+router.tool.timber	clause	timber groove plywood wood
+read.past.singular	left	he she it
+read.past.relative	clause	ago last_month last_year
+live.reside.infinitive	frame	to_@_in to_@_on to_@_with
+use.verb.direct	right	the these this your our my that
+tear.rip.context	adjacent	cloth fabric ripped
+router.network.context	adjacent	modem network packets
+router.tool.context	adjacent	wood groove cabinetmaker carpenter
+read.base.question	left	$modal_$subject $do_$subject
+wind.turn.question	left	$modal_$subject
+bow.bend.ship	right	of_the_ship of_the_ferry of_the_boat

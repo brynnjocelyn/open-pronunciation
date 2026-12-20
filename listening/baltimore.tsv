@@ -1,0 +1,21 @@
+id	group	target	prompt
+B01	coronal	two	Say two again.
+B02	coronal	do	Say do again.
+B03	coronal	new	Say new again.
+B04	coronal	soon	Say soon again.
+B05	other	food	Say food again.
+B06	other	moon	Say moon again.
+B07	other	goose	Say goose again.
+B08	other	blue	Say blue again.
+B09	before-l	pool	Say pool again.
+B10	before-l	cool	Say cool again.
+B11	before-l	school	Say school again.
+B12	before-l	tool	Say tool again.
+B13	conversation	two	We saved two seats near the door.
+B14	conversation	do	What should we do after lunch?
+B15	conversation	soon	Will they arrive soon?
+B16	conversation	food	Leave the food in the kitchen.
+B17	conversation	moon	Look at the moon tonight.
+B18	conversation	blue	She wore the blue coat.
+B19	conversation	pool	We met at the pool.
+B20	conversation	school	They walk to school together.

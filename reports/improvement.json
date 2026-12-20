@@ -1,0 +1,55 @@
+{
+  "validation": 75,
+  "protected": 93,
+  "model_checked": true,
+  "errors_before": [
+    {
+      "id": "dev-0070",
+      "word": "live",
+      "expected": "active",
+      "actual": null,
+      "source": "unknown",
+      "rules": []
+    },
+    {
+      "id": "dev-0071",
+      "word": "live",
+      "expected": "active",
+      "actual": null,
+      "source": "unknown",
+      "rules": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "dev-0070",
+      "word": "live",
+      "expected": "active",
+      "actual": "active",
+      "source": "rule",
+      "rules": [
+        "live.active.learned-right-session"
+      ],
+      "was": null
+    },
+    {
+      "id": "dev-0071",
+      "word": "live",
+      "expected": "active",
+      "actual": "active",
+      "source": "rule",
+      "rules": [
+        "live.active.learned-right-session"
+      ],
+      "was": null
+    }
+  ],
+  "remaining": [],
+  "rules_added": [
+    {
+      "id": "live.active.learned-right-session",
+      "support": 5,
+      "gains": 2
+    }
+  ]
+}

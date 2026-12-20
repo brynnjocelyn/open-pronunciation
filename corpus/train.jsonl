@@ -1,0 +1,153 @@
+{"id": "train-0001", "category": "grammar", "word": "read", "sense": "base", "text": "Could you read the map?", "start": 10, "end": 14}
+{"id": "train-0002", "category": "grammar", "word": "read", "sense": "base", "text": "We read at dawn every day.", "start": 3, "end": 7}
+{"id": "train-0003", "category": "grammar", "word": "read", "sense": "past", "text": "She read the last page.", "start": 4, "end": 8}
+{"id": "train-0004", "category": "grammar", "word": "read", "sense": "past", "text": "The minutes were read aloud.", "start": 17, "end": 21}
+{"id": "train-0005", "category": "grammar", "word": "live", "sense": "reside", "text": "We live on an island.", "start": 3, "end": 7}
+{"id": "train-0006", "category": "grammar", "word": "live", "sense": "reside", "text": "Where do foxes live?", "start": 15, "end": 19}
+{"id": "train-0007", "category": "meaning", "word": "live", "sense": "active", "text": "They went live at noon.", "start": 10, "end": 14}
+{"id": "train-0008", "category": "meaning", "word": "live", "sense": "active", "text": "We heard live music outside.", "start": 9, "end": 13}
+{"id": "train-0009", "category": "meaning", "word": "lead", "sense": "metal", "text": "Avoid old lead paint.", "start": 10, "end": 14}
+{"id": "train-0010", "category": "meaning", "word": "lead", "sense": "metal", "text": "The sample contained metallic lead.", "start": 30, "end": 34}
+{"id": "train-0011", "category": "meaning", "word": "lead", "sense": "guide", "text": "You can lead the way.", "start": 8, "end": 12}
+{"id": "train-0012", "category": "meaning", "word": "lead", "sense": "guide", "text": "Who is the lead singer?", "start": 11, "end": 15}
+{"id": "train-0013", "category": "meaning", "word": "wind", "sense": "air", "text": "A gentle wind stirred the flags.", "start": 9, "end": 13}
+{"id": "train-0014", "category": "meaning", "word": "wind", "sense": "air", "text": "The wind blew all night.", "start": 4, "end": 8}
+{"id": "train-0015", "category": "meaning", "word": "wind", "sense": "turn", "text": "Can you wind this watch?", "start": 8, "end": 12}
+{"id": "train-0016", "category": "meaning", "word": "wind", "sense": "turn", "text": "I forgot to wind the clock.", "start": 12, "end": 16}
+{"id": "train-0017", "category": "meaning", "word": "bass", "sense": "fish", "text": "We caught a largemouth bass.", "start": 23, "end": 27}
+{"id": "train-0018", "category": "meaning", "word": "bass", "sense": "fish", "text": "He grilled sea bass.", "start": 15, "end": 19}
+{"id": "train-0019", "category": "meaning", "word": "bass", "sense": "music", "text": "She plays bass in a trio.", "start": 10, "end": 14}
+{"id": "train-0020", "category": "meaning", "word": "bass", "sense": "music", "text": "Try the bass guitar.", "start": 8, "end": 12}
+{"id": "train-0021", "category": "meaning", "word": "bow", "sense": "bend", "text": "The dancers took a bow.", "start": 19, "end": 22}
+{"id": "train-0022", "category": "meaning", "word": "bow", "sense": "bend", "text": "They bow before the queen.", "start": 5, "end": 8}
+{"id": "train-0023", "category": "meaning", "word": "bow", "sense": "arch", "text": "She wore a bow tie.", "start": 11, "end": 14}
+{"id": "train-0024", "category": "meaning", "word": "bow", "sense": "arch", "text": "A wooden bow hung there.", "start": 9, "end": 12}
+{"id": "train-0025", "category": "meaning", "word": "tear", "sense": "eye", "text": "A tear slid down his nose.", "start": 2, "end": 6}
+{"id": "train-0026", "category": "meaning", "word": "tear", "sense": "eye", "text": "One tear rolled onto the pillow.", "start": 4, "end": 8}
+{"id": "train-0027", "category": "meaning", "word": "tear", "sense": "rip", "text": "Please tear along the fold.", "start": 7, "end": 11}
+{"id": "train-0028", "category": "meaning", "word": "tear", "sense": "rip", "text": "The claws can tear leather.", "start": 14, "end": 18}
+{"id": "train-0029", "category": "grammar", "word": "wound", "sense": "injury", "text": "The deep wound needed stitches.", "start": 9, "end": 14}
+{"id": "train-0030", "category": "grammar", "word": "wound", "sense": "injury", "text": "The wound healed quickly.", "start": 4, "end": 9}
+{"id": "train-0031", "category": "grammar", "word": "wound", "sense": "wrapped", "text": "She wound up the toy.", "start": 4, "end": 9}
+{"id": "train-0032", "category": "grammar", "word": "wound", "sense": "wrapped", "text": "The road wound through the forest.", "start": 9, "end": 14}
+{"id": "train-0033", "category": "meaning", "word": "minute", "sense": "time", "text": "Wait another minute.", "start": 13, "end": 19}
+{"id": "train-0034", "category": "meaning", "word": "minute", "sense": "time", "text": "The bell rang every minute.", "start": 20, "end": 26}
+{"id": "train-0035", "category": "meaning", "word": "minute", "sense": "tiny", "text": "We found minute particles.", "start": 9, "end": 15}
+{"id": "train-0036", "category": "meaning", "word": "minute", "sense": "tiny", "text": "The scan reveals minute details.", "start": 17, "end": 23}
+{"id": "train-0037", "category": "grammar", "word": "dove", "sense": "bird", "text": "A white dove landed nearby.", "start": 8, "end": 12}
+{"id": "train-0038", "category": "grammar", "word": "dove", "sense": "bird", "text": "The dove flew away.", "start": 4, "end": 8}
+{"id": "train-0039", "category": "grammar", "word": "dove", "sense": "dived", "text": "He dove under the raft.", "start": 3, "end": 7}
+{"id": "train-0040", "category": "grammar", "word": "dove", "sense": "dived", "text": "She dove into the surf.", "start": 4, "end": 8}
+{"id": "train-0041", "category": "technical", "word": "record", "sense": "noun", "text": "Delete this record safely.", "start": 12, "end": 18}
+{"id": "train-0042", "category": "technical", "word": "record", "sense": "noun", "text": "That record contains two keys.", "start": 5, "end": 11}
+{"id": "train-0043", "category": "technical", "word": "record", "sense": "verb", "text": "Please record a trace.", "start": 7, "end": 13}
+{"id": "train-0044", "category": "technical", "word": "record", "sense": "verb", "text": "We record every failure.", "start": 3, "end": 9}
+{"id": "train-0045", "category": "technical", "word": "project", "sense": "noun", "text": "Open our project folder.", "start": 9, "end": 16}
+{"id": "train-0046", "category": "technical", "word": "project", "sense": "noun", "text": "The project has no dependencies.", "start": 4, "end": 11}
+{"id": "train-0047", "category": "grammar", "word": "project", "sense": "verb", "text": "We project stronger sales.", "start": 3, "end": 10}
+{"id": "train-0048", "category": "grammar", "word": "project", "sense": "verb", "text": "They project images onto glass.", "start": 5, "end": 12}
+{"id": "train-0049", "category": "technical", "word": "object", "sense": "noun", "text": "Return an object here.", "start": 10, "end": 16}
+{"id": "train-0050", "category": "technical", "word": "object", "sense": "noun", "text": "This object stores settings.", "start": 5, "end": 11}
+{"id": "train-0051", "category": "grammar", "word": "object", "sense": "verb", "text": "I object to the fee.", "start": 2, "end": 8}
+{"id": "train-0052", "category": "grammar", "word": "object", "sense": "verb", "text": "Would you object to a delay?", "start": 10, "end": 16}
+{"id": "train-0053", "category": "meaning", "word": "reject", "sense": "noun", "text": "It was a reject from the mill.", "start": 9, "end": 15}
+{"id": "train-0054", "category": "meaning", "word": "reject", "sense": "noun", "text": "The inspector found another reject.", "start": 28, "end": 34}
+{"id": "train-0055", "category": "technical", "word": "reject", "sense": "verb", "text": "We reject invalid input.", "start": 3, "end": 9}
+{"id": "train-0056", "category": "technical", "word": "reject", "sense": "verb", "text": "The server must reject duplicates.", "start": 16, "end": 22}
+{"id": "train-0057", "category": "grammar", "word": "present", "sense": "noun", "text": "Open your present now.", "start": 10, "end": 17}
+{"id": "train-0058", "category": "grammar", "word": "present", "sense": "noun", "text": "The present arrived late.", "start": 4, "end": 11}
+{"id": "train-0059", "category": "grammar", "word": "present", "sense": "verb", "text": "Please present your evidence.", "start": 7, "end": 14}
+{"id": "train-0060", "category": "grammar", "word": "present", "sense": "verb", "text": "They present results on Friday.", "start": 5, "end": 12}
+{"id": "train-0061", "category": "technical", "word": "use", "sense": "noun", "text": "The use of tabs is optional.", "start": 4, "end": 7}
+{"id": "train-0062", "category": "technical", "word": "use", "sense": "noun", "text": "We track the use of memory.", "start": 13, "end": 16}
+{"id": "train-0063", "category": "technical", "word": "use", "sense": "verb", "text": "They use a shared library.", "start": 5, "end": 8}
+{"id": "train-0064", "category": "technical", "word": "use", "sense": "verb", "text": "Please use small batches.", "start": 7, "end": 10}
+{"id": "train-0065", "category": "meaning", "word": "close", "sense": "near", "text": "The park is close by.", "start": 12, "end": 17}
+{"id": "train-0066", "category": "meaning", "word": "close", "sense": "near", "text": "My close friend called.", "start": 3, "end": 8}
+{"id": "train-0067", "category": "technical", "word": "close", "sense": "shut", "text": "Please close both tabs.", "start": 7, "end": 12}
+{"id": "train-0068", "category": "technical", "word": "close", "sense": "shut", "text": "Always close the socket.", "start": 7, "end": 12}
+{"id": "train-0069", "category": "meaning", "word": "refuse", "sense": "waste", "text": "The refuse truck is late.", "start": 4, "end": 10}
+{"id": "train-0070", "category": "meaning", "word": "refuse", "sense": "waste", "text": "We pay for refuse collection.", "start": 11, "end": 17}
+{"id": "train-0071", "category": "meaning", "word": "refuse", "sense": "decline", "text": "They refuse to surrender.", "start": 5, "end": 11}
+{"id": "train-0072", "category": "meaning", "word": "refuse", "sense": "decline", "text": "I refuse to sign.", "start": 2, "end": 8}
+{"id": "train-0073", "category": "technical", "word": "content", "sense": "material", "text": "Check the content type.", "start": 10, "end": 17}
+{"id": "train-0074", "category": "technical", "word": "content", "sense": "material", "text": "Digital content requires storage.", "start": 8, "end": 15}
+{"id": "train-0075", "category": "meaning", "word": "content", "sense": "satisfied", "text": "I am content with my choice.", "start": 5, "end": 12}
+{"id": "train-0076", "category": "meaning", "word": "content", "sense": "satisfied", "text": "They felt content with the result.", "start": 10, "end": 17}
+{"id": "train-0077", "category": "grammar", "word": "separate", "sense": "apart", "text": "We chose two separate rooms.", "start": 13, "end": 21}
+{"id": "train-0078", "category": "grammar", "word": "separate", "sense": "apart", "text": "Give each team a separate key.", "start": 17, "end": 25}
+{"id": "train-0079", "category": "grammar", "word": "separate", "sense": "divide", "text": "Please separate the sheets.", "start": 7, "end": 15}
+{"id": "train-0080", "category": "grammar", "word": "separate", "sense": "divide", "text": "You must separate eggs carefully.", "start": 9, "end": 17}
+{"id": "train-0081", "category": "technical", "word": "console", "sense": "noun", "text": "Check the debug console.", "start": 16, "end": 23}
+{"id": "train-0082", "category": "technical", "word": "console", "sense": "noun", "text": "Open a serial console.", "start": 14, "end": 21}
+{"id": "train-0083", "category": "meaning", "word": "console", "sense": "verb", "text": "We tried to console him.", "start": 12, "end": 19}
+{"id": "train-0084", "category": "meaning", "word": "console", "sense": "verb", "text": "I console my sister.", "start": 2, "end": 9}
+{"id": "train-0085", "category": "technical", "word": "import", "sense": "noun", "text": "An import failed last night.", "start": 3, "end": 9}
+{"id": "train-0086", "category": "technical", "word": "import", "sense": "noun", "text": "The import job timed out.", "start": 4, "end": 10}
+{"id": "train-0087", "category": "technical", "word": "import", "sense": "verb", "text": "Please import the module.", "start": 7, "end": 13}
+{"id": "train-0088", "category": "technical", "word": "import", "sense": "verb", "text": "We import three tables.", "start": 3, "end": 9}
+{"id": "train-0089", "category": "technical", "word": "export", "sense": "noun", "text": "The export is complete.", "start": 4, "end": 10}
+{"id": "train-0090", "category": "technical", "word": "export", "sense": "noun", "text": "Check our export format.", "start": 10, "end": 16}
+{"id": "train-0091", "category": "technical", "word": "export", "sense": "verb", "text": "They export metrics daily.", "start": 5, "end": 11}
+{"id": "train-0092", "category": "technical", "word": "export", "sense": "verb", "text": "I export the table.", "start": 2, "end": 8}
+{"id": "train-0093", "category": "technical", "word": "attribute", "sense": "noun", "text": "Add an attribute here.", "start": 7, "end": 16}
+{"id": "train-0094", "category": "technical", "word": "attribute", "sense": "noun", "text": "Check the XML attribute.", "start": 14, "end": 23}
+{"id": "train-0095", "category": "grammar", "word": "attribute", "sense": "verb", "text": "I attribute it to luck.", "start": 2, "end": 11}
+{"id": "train-0096", "category": "grammar", "word": "attribute", "sense": "verb", "text": "They attribute growth to rain.", "start": 5, "end": 14}
+{"id": "train-0097", "category": "technical", "word": "contract", "sense": "noun", "text": "The contract defines each endpoint.", "start": 4, "end": 12}
+{"id": "train-0098", "category": "technical", "word": "contract", "sense": "noun", "text": "Our contract specifies types.", "start": 4, "end": 12}
+{"id": "train-0099", "category": "meaning", "word": "contract", "sense": "verb", "text": "The muscles will contract.", "start": 17, "end": 25}
+{"id": "train-0100", "category": "meaning", "word": "contract", "sense": "verb", "text": "Metals can contract in winter.", "start": 11, "end": 19}
+{"id": "train-0101", "category": "grammar", "word": "permit", "sense": "noun", "text": "Show your permit please.", "start": 10, "end": 16}
+{"id": "train-0102", "category": "grammar", "word": "permit", "sense": "noun", "text": "The permit expired.", "start": 4, "end": 10}
+{"id": "train-0103", "category": "technical", "word": "permit", "sense": "verb", "text": "We permit only local traffic.", "start": 3, "end": 9}
+{"id": "train-0104", "category": "technical", "word": "permit", "sense": "verb", "text": "They permit short names.", "start": 5, "end": 11}
+{"id": "train-0105", "category": "technical", "word": "cache", "sense": "storage", "text": "Clear the cache before testing.", "start": 10, "end": 15}
+{"id": "train-0106", "category": "technical", "word": "cache", "sense": "storage", "text": "A warm cache speeds up reads.", "start": 7, "end": 12}
+{"id": "train-0107", "category": "technical", "word": "queue", "sense": "line", "text": "The queue has five tasks.", "start": 4, "end": 9}
+{"id": "train-0108", "category": "technical", "word": "queue", "sense": "line", "text": "Drain the queue before shutdown.", "start": 10, "end": 15}
+{"id": "train-0109", "category": "technical", "word": "kernel", "sense": "core", "text": "Install the new kernel.", "start": 16, "end": 22}
+{"id": "train-0110", "category": "technical", "word": "kernel", "sense": "core", "text": "The kernel controls memory.", "start": 4, "end": 10}
+{"id": "train-0111", "category": "technical", "word": "schema", "sense": "structure", "text": "Check the database schema.", "start": 19, "end": 25}
+{"id": "train-0112", "category": "technical", "word": "schema", "sense": "structure", "text": "The schema defines each field.", "start": 4, "end": 10}
+{"id": "train-0113", "category": "technical", "word": "daemon", "sense": "service", "text": "The daemon starts on boot.", "start": 4, "end": 10}
+{"id": "train-0114", "category": "technical", "word": "daemon", "sense": "service", "text": "Stop the print daemon.", "start": 15, "end": 21}
+{"id": "train-0115", "category": "technical", "word": "router", "sense": "network", "text": "Reset the wireless router.", "start": 19, "end": 25}
+{"id": "train-0116", "category": "technical", "word": "router", "sense": "network", "text": "The network router forwards packets.", "start": 12, "end": 18}
+{"id": "train-0117", "category": "meaning", "word": "router", "sense": "tool", "text": "Hold the plunge router firmly.", "start": 16, "end": 22}
+{"id": "train-0118", "category": "meaning", "word": "router", "sense": "tool", "text": "A handheld router cut the groove.", "start": 11, "end": 17}
+{"id": "train-0119", "category": "context", "word": "read", "sense": "base", "text": "I read the bulletin.", "start": 2, "end": 6, "previous": "This is part of my routine every day."}
+{"id": "train-0120", "category": "context", "word": "read", "sense": "past", "text": "I read the bulletin.", "start": 2, "end": 6, "previous": "Here is what happened yesterday."}
+{"id": "train-0121", "category": "context", "word": "read", "sense": "base", "text": "We read the new schedule.", "start": 3, "end": 7, "following": "This happens every morning."}
+{"id": "train-0122", "category": "context", "word": "read", "sense": "past", "text": "We read the new schedule.", "start": 3, "end": 7, "following": "The meeting took place last night."}
+{"id": "train-0123", "category": "context", "word": "read", "sense": "base", "text": "I read my notes.", "start": 2, "end": 6, "previous": "I follow this checklist daily."}
+{"id": "train-0124", "category": "context", "word": "read", "sense": "past", "text": "I read my notes.", "start": 2, "end": 6, "previous": "I finished my review yesterday."}
+{"id": "train-0125", "category": "context", "word": "bass", "sense": "fish", "text": "I went to see the bass.", "start": 18, "end": 22, "following": "The aquarium had a new fish."}
+{"id": "train-0126", "category": "context", "word": "bass", "sense": "music", "text": "I went to see the bass.", "start": 18, "end": 22, "following": "The orchestra displayed its instruments."}
+{"id": "train-0127", "category": "context", "word": "bass", "sense": "fish", "text": "We photographed the bass.", "start": 20, "end": 24, "previous": "It was a fishing contest."}
+{"id": "train-0128", "category": "context", "word": "bass", "sense": "music", "text": "We photographed the bass.", "start": 20, "end": 24, "previous": "The band needed album art."}
+{"id": "train-0129", "category": "context", "word": "lead", "sense": "metal", "text": "They traced the lead.", "start": 16, "end": 20, "following": "The toxic metal left a trail."}
+{"id": "train-0130", "category": "context", "word": "lead", "sense": "guide", "text": "They traced the lead.", "start": 16, "end": 20, "following": "The detective had a new clue."}
+{"id": "train-0131", "category": "context", "word": "lead", "sense": "metal", "text": "They tested the lead.", "start": 16, "end": 20, "previous": "A smelter delivered a metal sample."}
+{"id": "train-0132", "category": "context", "word": "lead", "sense": "guide", "text": "They tested the lead.", "start": 16, "end": 20, "previous": "The investigation produced a tip."}
+{"id": "train-0133", "category": "context", "word": "bow", "sense": "arch", "text": "I admired the bow.", "start": 14, "end": 17, "following": "The archer showed me her equipment."}
+{"id": "train-0134", "category": "context", "word": "bow", "sense": "bend", "text": "I admired the bow.", "start": 14, "end": 17, "following": "The dancer acknowledged the applause."}
+{"id": "train-0135", "category": "context", "word": "bow", "sense": "arch", "text": "She pointed at the bow.", "start": 19, "end": 22, "previous": "The arrow was still in the quiver."}
+{"id": "train-0136", "category": "context", "word": "bow", "sense": "bend", "text": "She pointed at the bow.", "start": 19, "end": 22, "previous": "The ship was coming into port."}
+{"id": "train-0137", "category": "context", "word": "tear", "sense": "eye", "text": "She noticed a tear.", "start": 14, "end": 18, "following": "Her son was crying."}
+{"id": "train-0138", "category": "context", "word": "tear", "sense": "rip", "text": "She noticed a tear.", "start": 14, "end": 18, "following": "The fabric had ripped."}
+{"id": "train-0139", "category": "context", "word": "router", "sense": "network", "text": "I put the router away.", "start": 10, "end": 16, "previous": "The network was now offline."}
+{"id": "train-0140", "category": "context", "word": "router", "sense": "tool", "text": "I put the router away.", "start": 10, "end": 16, "previous": "The carpenter had cut the groove."}
+{"id": "train-0141", "category": "technical", "word": "live", "sense": "active", "text": "A live session starts soon.", "start": 2, "end": 6}
+{"id": "train-0142", "category": "technical", "word": "live", "sense": "active", "text": "We watched a live session.", "start": 13, "end": 17}
+{"id": "train-0143", "category": "technical", "word": "live", "sense": "active", "text": "Book a live session today.", "start": 7, "end": 11}
+{"id": "train-0144", "category": "technical", "word": "live", "sense": "active", "text": "The live session just ended.", "start": 4, "end": 8}
+{"id": "train-0145", "category": "technical", "word": "live", "sense": "active", "text": "A live session includes questions.", "start": 2, "end": 6}
+{"id": "train-0146", "category": "meaning", "word": "record", "sense": "noun", "text": "The record label moved.", "start": 4, "end": 10}
+{"id": "train-0147", "category": "meaning", "word": "record", "sense": "noun", "text": "A record label contacted the singer.", "start": 2, "end": 8}
+{"id": "train-0148", "category": "meaning", "word": "record", "sense": "noun", "text": "His record label released a single.", "start": 4, "end": 10}
+{"id": "train-0149", "category": "meaning", "word": "record", "sense": "noun", "text": "Her record label hired a producer.", "start": 4, "end": 10}
+{"id": "train-0150", "category": "technical", "word": "read", "sense": "base", "text": "My editor can read the file.", "start": 14, "end": 18}
+{"id": "train-0151", "category": "technical", "word": "read", "sense": "base", "text": "I need read access to this folder.", "start": 7, "end": 11}
+{"id": "train-0152", "category": "technical", "word": "read", "sense": "base", "text": "The backup is read-only.", "start": 14, "end": 18}
+{"id": "train-0153", "category": "technical", "word": "read", "sense": "base", "text": "We read the logs every day.", "start": 3, "end": 7}
