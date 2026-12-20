@@ -1,0 +1,13 @@
+id	group	target	prompt
+W01	before-t	cot	Say cot again.
+W02	before-t	caught	Say caught again.
+W03	before-k	stock	Say stock again.
+W04	before-k	stalk	Say stalk again.
+W05	before-n	don	Say don again.
+W06	before-n	dawn	Say dawn again.
+W07	control	cat	Say cat again.
+W08	control	coat	Say coat again.
+W09	conversation	cot	The tent has room for a cot.
+W10	conversation	caught	I caught the last train home.
+W11	conversation	stock	We used vegetable stock for the soup.
+W12	conversation	stalk	The tallest stalk bent in the wind.

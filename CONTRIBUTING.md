@@ -55,3 +55,15 @@ Run `python3 -m tools.rulebook > RULEBOOK.md` to refresh the readable rules.
 Add original examples in [the corpus format](corpus/README.md).
 Keep development and training target sentences separate. Reserve the test set for reporting.
 Keep all new private recordings, ratings and answer keys under `local/`.
+
+## Minimum evidence for a rule
+
+1. Add a labeled sentence where the rule selects the expected sound. The example must trigger the rule at the winning priority.
+2. Add a competing reading. Include an ambiguous example when context may not be enough.
+3. Run `python3 -m tools.rulebook > RULEBOOK.md`. The generated entry links to the protected example.
+4. Regenerate the candidate rule file, weights and reports using [the benchmark commands](BENCHMARK.md) when their inputs change.
+5. Run `python3 -m unittest discover -s tests -v`. Report errors fixed and correct readings lost, by word.
+
+For audio sources, record the publisher, original URL, license evidence, time range and any edits.
+Keep catalog leads separate from material cleared for training. A public URL alone cannot establish permission or regional origin.
+Do not post private voice recordings, consent forms, speaker identifiers or listening keys.

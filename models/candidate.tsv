@@ -103,4 +103,26 @@ router.tool.context	adjacent	wood groove cabinetmaker carpenter
 read.base.question	left	$modal_$subject $do_$subject
 wind.turn.question	left	$modal_$subject
 bow.bend.ship	right	of_the_ship of_the_ferry of_the_boat
+read.base.inversion	frame	$modal_$singular_@ $do_$singular_@ $modal_$singular_$adverb_@ $do_$singular_$adverb_@
+read.base.negation	left	must_not_ever should_not_ever did_not_even could_not_even
+read.past.question	frame	$have_$singular_@ $have_$subject_@ $have_$singular_$adverb_@ $have_$subject_$adverb_@
+read.past.contracted	left	hasn't hadn't haven't hasn't_yet hadn't_yet haven't_yet
+read.past.adjective	left	well_- much_- widely_- little_-
+read.base.storage	frame	@_-_modify_-_write @_/_write @_/_write_access
+read.base.access	frame	requires_@_access require_@_access allow_@_access allows_@_access grant_@_permission grants_@_access
+read.base.request	left	please_also please_first please_carefully
+live.reside.progression	frame	$subject_$frequency_@_$place $resident_$frequency_@_$place
+live.reside.question	frame	do_$resident_@ did_$resident_@ can_$resident_@
+live.reside.duration	right	forever longer happily peacefully
+live.active.stage	left	performed performing performs played playing singing sang televised streamed streaming
+live.active.technical	right	dashboard preview reload migration traffic endpoint database environment deployment connection microphone transcript telemetry
+live.active.transmission	right	-_stream -_streaming -_action -_blog
+live.active.timing	frame	go_@_in goes_@_in went_@_in going_@_in
+record.noun.storage	left	database audit patient medical criminal vinyl
+record.verb.request	right	their_audio a_video a_message your_voice a_call
+use.noun.compound	frame	a_@_case the_@_case common_@_cases valid_@_cases
+use.verb.negation	left	don't doesn't didn't never cannot can't won't
+close.near.measure	right	enough together proximity attention
+close.shut.command	right	both_tabs all_tabs any_open
+lead.metal.chemistry	right	sulfate sulphate solder smelting contamination
 live.active.learned-right-session	right	session

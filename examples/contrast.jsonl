@@ -91,3 +91,67 @@
 {"word": "daemon", "sense": "service", "text": "The daemon starts on boot.", "start": 4, "end": 10}
 {"word": "router", "sense": "network", "text": "Reset the wireless router.", "start": 19, "end": 25}
 {"word": "router", "sense": "tool", "text": "Hold the plunge router firmly.", "start": 16, "end": 22}
+{"word": "attribute", "sense": "noun", "text": "The XML attribute identifies a section.", "start": 8, "end": 17}
+{"word": "bass", "sense": "music", "text": "He played bass for three bands.", "start": 10, "end": 14}
+{"word": "bow", "sense": "arch", "text": "I strung my hunting bow.", "start": 20, "end": 23}
+{"word": "bow", "sense": "bend", "text": "The cast will bow before leaving.", "start": 14, "end": 17}
+{"word": "bow", "sense": "bend", "text": "A wave hit the bow of the ship.", "start": 15, "end": 18}
+{"word": "console", "sense": "noun", "text": "Switch on the console now.", "start": 14, "end": 21}
+{"word": "content", "sense": "material", "text": "A class for content creators begins soon.", "start": 12, "end": 19}
+{"word": "dove", "sense": "bird", "text": "The dove flew over our fence.", "start": 4, "end": 8}
+{"word": "export", "sense": "noun", "text": "Choose a different export format.", "start": 19, "end": 25}
+{"word": "import", "sense": "noun", "text": "A nightly import job failed.", "start": 10, "end": 16}
+{"word": "lead", "sense": "guide", "text": "Which road will lead home?", "start": 16, "end": 20}
+{"word": "lead", "sense": "metal", "text": "Keep away from molten lead.", "start": 22, "end": 26}
+{"word": "live", "sense": "reside", "text": "I want to live with my parents.", "start": 10, "end": 14}
+{"word": "minute", "sense": "time", "text": "We took a five-minute-long break.", "start": 15, "end": 21}
+{"word": "read", "sense": "base", "text": "Did you read his message?", "start": 8, "end": 12}
+{"word": "read", "sense": "past", "text": "We read that story last year.", "start": 3, "end": 7}
+{"word": "read", "sense": "past", "text": "He read the entire manual.", "start": 3, "end": 7}
+{"word": "router", "sense": "network", "text": "The router needs attention.", "start": 4, "end": 10, "previous": "Check the modem first."}
+{"word": "router", "sense": "network", "text": "The router dropped several packets.", "start": 4, "end": 10}
+{"word": "router", "sense": "tool", "text": "She bought a router.", "start": 13, "end": 19, "previous": "The carpenter needed another tool."}
+{"word": "router", "sense": "tool", "text": "I used a router to cut the groove.", "start": 9, "end": 15}
+{"word": "tear", "sense": "eye", "text": "She wiped away a tear.", "start": 17, "end": 21, "previous": "She was crying."}
+{"word": "tear", "sense": "rip", "text": "The waves tear down the wall.", "start": 10, "end": 14}
+{"word": "tear", "sense": "rip", "text": "She showed me the tear.", "start": 18, "end": 22, "following": "The fabric had split along the seam."}
+{"word": "use", "sense": "noun", "text": "Careful use of water matters.", "start": 8, "end": 11}
+{"word": "use", "sense": "verb", "text": "Use this folder for drafts.", "start": 0, "end": 3}
+{"word": "wind", "sense": "air", "text": "The wind speed fell below ten knots.", "start": 4, "end": 8}
+{"word": "wind", "sense": "turn", "text": "Could you wind my watch?", "start": 10, "end": 14}
+{"word": "wind", "sense": "turn", "text": "The paths wind around a hill.", "start": 10, "end": 14}
+{"word": "wound", "sense": "injury", "text": "Clean the deep wound carefully.", "start": 15, "end": 20}
+{"word": "read", "sense": "base", "text": "Did he read it?", "start": 7, "end": 11}
+{"word": "read", "sense": "base", "text": "Could she still read the sign?", "start": 16, "end": 20}
+{"word": "read", "sense": "base", "text": "They could not even read the title.", "start": 20, "end": 24}
+{"word": "read", "sense": "past", "text": "Has she read my letter?", "start": 8, "end": 12}
+{"word": "read", "sense": "past", "text": "I haven't yet read your notes.", "start": 14, "end": 18}
+{"word": "read", "sense": "past", "text": "The guest is well-read.", "start": 18, "end": 22}
+{"word": "read", "sense": "base", "text": "Implement a read-modify-write cycle.", "start": 12, "end": 16}
+{"word": "read", "sense": "base", "text": "These tools require read access.", "start": 20, "end": 24}
+{"word": "read", "sense": "base", "text": "Please carefully read each question.", "start": 17, "end": 21}
+{"word": "live", "sense": "reside", "text": "We now live in Maine.", "start": 7, "end": 11}
+{"word": "live", "sense": "reside", "text": "Where do foxes live in winter?", "start": 15, "end": 19}
+{"word": "live", "sense": "reside", "text": "Do they live longer in captivity?", "start": 8, "end": 12}
+{"word": "live", "sense": "active", "text": "They performed live in Madrid.", "start": 15, "end": 19}
+{"word": "live", "sense": "active", "text": "Open the live preview.", "start": 9, "end": 13}
+{"word": "live", "sense": "active", "text": "It was a live-action film.", "start": 9, "end": 13}
+{"word": "live", "sense": "active", "text": "We go live in ten minutes.", "start": 6, "end": 10}
+{"word": "record", "sense": "noun", "text": "Keep a separate audit record.", "start": 22, "end": 28}
+{"word": "record", "sense": "verb", "text": "Record a message after the tone.", "start": 0, "end": 6}
+{"word": "use", "sense": "noun", "text": "Consider several valid use cases.", "start": 23, "end": 26}
+{"word": "use", "sense": "verb", "text": "We don't use plastic here.", "start": 9, "end": 12}
+{"word": "close", "sense": "near", "text": "We are close enough to walk.", "start": 7, "end": 12}
+{"word": "close", "sense": "shut", "text": "Close both tabs before the update.", "start": 0, "end": 5}
+{"word": "lead", "sense": "metal", "text": "They found lead contamination near the site.", "start": 11, "end": 15}
+{"word": "read", "sense": "base", "text": "Did it read the drive yesterday?", "start": 7, "end": 11}
+{"word": "read", "sense": "past", "text": "It read the drive yesterday.", "start": 3, "end": 7}
+{"word": "read", "sense": "base", "text": "Will she read it tomorrow?", "start": 9, "end": 13}
+{"word": "read", "sense": "past", "text": "She read it on the bus.", "start": 4, "end": 8}
+{"word": "live", "sense": "active", "text": "The clinic is now live.", "start": 18, "end": 22}
+{"word": "live", "sense": "reside", "text": "They still live near the clinic.", "start": 11, "end": 15}
+{"word": "use", "sense": "verb", "text": "We use cases to ship cameras.", "start": 3, "end": 6}
+{"word": "use", "sense": "noun", "text": "The use case describes a login.", "start": 4, "end": 7}
+{"word": "read", "sense": null, "text": "I read the paper on the train.", "start": 2, "end": 6}
+{"word": "lead", "sense": null, "text": "They discussed the lead.", "start": 19, "end": 23}
+{"word": "bow", "sense": null, "text": "I saw a bow on the table.", "start": 8, "end": 11}

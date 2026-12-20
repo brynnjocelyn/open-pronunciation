@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' data:; worker-src data:; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Field recorder · Open Pronunciation</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --paper: #f8f7f2;
+        --ink: #143630;
+        --teal: #006f60;
+        --line: #d4dbd5;
+        --soft: #546961;
+        --red: #b13824;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      header,
+      footer,
+      .row,
+      .actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      header,
+      footer {
+        max-width: 1180px;
+        margin: auto;
+        padding: 24px 5vw;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+      }
+      .brand,
+      .local,
+      button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .local {
+        font-size: 13px;
+        font-weight: 550;
+        letter-spacing: 0;
+        color: var(--teal);
+      }
+      main {
+        max-width: 840px;
+        margin: clamp(38px, 7vh, 86px) auto;
+        padding: 0 28px;
+      }
+      h1 {
+        font:
+          normal clamp(36px, 6vw, 60px) / 1.13 Georgia,
+          serif;
+        letter-spacing: -0.035em;
+        margin: 18px 0 24px;
+        text-wrap: balance;
+      }
+      p {
+        max-width: 60ch;
+        color: var(--soft);
+      }
+      label {
+        font-size: 14px;
+        font-weight: 650;
+      }
+      button,
+      select {
+        font: 600 15px system-ui;
+        min-height: 46px;
+        border: 1px solid #a2b4a9;
+        background: transparent;
+        color: var(--ink);
+        padding: 12px 19px;
+        cursor: pointer;
+        border-radius: 8px;
+      }
+      button:hover,
+      select:hover {
+        background: #e5eee7;
+      }
+      button:disabled {
+        opacity: 0.48;
+        cursor: default;
+      }
+      button.primary {
+        background: var(--teal);
+        color: white;
+        border-color: transparent;
+      }
+      button.primary:hover {
+        background: #05574c;
+      }
+      button.recording {
+        background: var(--red);
+      }
+      button.link {
+        border: 0;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      button:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #de9a31;
+        outline-offset: 4px;
+      }
+      select {
+        width: 100%;
+        background: white;
+        font-weight: 500;
+        margin: 7px 0 20px;
+      }
+      small,
+      footer {
+        color: var(--soft);
+        font-size: 13px;
+      }
+      form {
+        max-width: 510px;
+        margin-top: 30px;
+      }
+      .kicker {
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        font-size: 12px;
+        font-weight: 720;
+        color: var(--teal);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      progress {
+        height: 6px;
+        width: 100%;
+        accent-color: var(--teal);
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: clamp(17px, 4vw, 32px);
+        margin: 26px 0;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 76px;
+        margin: 12px 0 20px;
+      }
+      audio {
+        width: 100%;
+        margin: 12px auto;
+      }
+      time {
+        font-variant-numeric: tabular-nums;
+        font-size: 18px;
+      }
+      .dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 100%;
+        background: currentColor;
+      }
+      .recording .dot {
+        border-radius: 1px;
+      }
+      #notice {
+        margin: 12px 0;
+        color: var(--red);
+        font-weight: 600;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+      }
+      @media (max-width: 530px) {
+        main {
+          padding: 0 18px;
+        }
+        header {
+          font-size: 15px;
+          gap: 6px;
+          padding: 18px;
+        }
+        .local {
+          font-size: 12px;
+        }
+        .actions {
+          gap: 9px;
+        }
+        button {
+          padding: 10px 13px;
+        }
+        footer {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg
+          viewBox="0 0 38 34"
+          width="38"
+          height="34"
+          stroke="#006f60"
+          stroke-width="3.6"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M3 15v5m6-11v16m6-22v28m6-19v11m6-17v22m6-14v6" /></svg
+        >Open Pronunciation
+      </div>
+      <div class="local">
+        <svg
+          width="15"
+          height="17"
+          viewBox="0 0 16 18"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          aria-hidden="true"
+        >
+          <rect x="2" y="8" width="12" height="9" rx="2" />
+          <path d="M4 8V5a4 4 0 0 1 8 0v3M8 11v3" /></svg
+        >Local only
+      </div>
+    </header>
+    <main>
+      <section id="intro">
+        <div class="kicker">Field recorder</div>
+        <h1>Read in your own voice.</h1>
+        <p>
+          Choose a study you know well. Read each line twice in two rounds. Use
+          your usual accent and speaking pace.
+        </p>
+        <p>
+          You can listen, record again or skip any line. Your voice can identify
+          you. This page keeps audio in memory until you save a ZIP file or
+          close the page.
+        </p>
+        <form id="setup">
+          <label for="study">Study</label>
+          <select id="study"></select>
+          <div class="row">
+            <button class="primary" type="submit">
+              View prompts <span aria-hidden="true">→</span></button
+            ><small id="size"></small>
+          </div>
+        </form>
+      </section>
+      <section id="session" hidden>
+        <div class="row">
+          <span class="kicker" id="studyName"></span
+          ><small id="position"></small>
+        </div>
+        <progress
+          aria-label="Prompts completed"
+          id="progress"
+          value="0"
+          max="1"
+        ></progress>
+        <h1 id="phrase" tabindex="-1"></h1>
+        <div id="take" class="panel">
+          <div class="row">
+            <strong id="status" aria-live="polite">Ready to record</strong
+            ><time id="timer">0:00</time>
+          </div>
+          <canvas
+            width="840"
+            height="90"
+            id="scope"
+            aria-hidden="true"
+          ></canvas>
+          <audio id="player" controls hidden></audio>
+          <div class="actions">
+            <button class="primary" id="record">
+              <span class="dot"></span><span id="recordText">Record</span>
+            </button>
+            <button class="link" id="skip">Skip prompt</button>
+            <button class="primary" id="keep" hidden>
+              Keep and continue →
+            </button>
+          </div>
+        </div>
+        <p id="help">
+          Allow microphone access when ready. Record in a quiet place. Each take
+          stops after 20 seconds.
+        </p>
+        <div class="actions">
+          <button id="save" disabled>Save ZIP</button><small id="count"></small
+          ><button class="link" id="reset">End session</button>
+        </div>
+      </section>
+      <div id="notice" role="alert"></div>
+    </main>
+    <footer>
+      <span>Regional speech studies</span
+      ><span>This page sends no audio or personal data.</span>
+    </footer>
+    <script>
+      "use strict";
+      const studies = "STUDIES_PLACEHOLDER";
+      const $ = (id) => document.getElementById(id);
+      const enc = new TextEncoder();
+      let prompts,
+        study,
+        index,
+        draft,
+        saved,
+        dirty = false,
+        stage = "idle",
+        start,
+        frame,
+        timeout,
+        stream,
+        ctx,
+        node,
+        level;
+      function shuffled(items) {
+        const a = items.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+          let j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      }
+      function wav(pcm, rate) {
+        const data = new Uint8Array(44 + pcm.length * 2),
+          view = new DataView(data.buffer);
+        const text = (at, s) => data.set(enc.encode(s), at);
+        const u32 = (at, n) => view.setUint32(at, n, true);
+        const u16 = (at, n) => view.setUint16(at, n, true);
+        text(0, "RIFF");
+        u32(4, data.length - 8);
+        text(8, "WAVEfmt ");
+        u32(16, 16);
+        u16(20, 1);
+        u16(22, 1);
+        u32(24, rate);
+        u32(28, rate * 2);
+        u16(32, 2);
+        u16(34, 16);
+        text(36, "data");
+        u32(40, data.length - 44);
+        pcm.forEach((v, i) =>
+          view.setInt16(
+            44 + i * 2,
+            Math.round(Math.max(-1, Math.min(1, v)) * 32767),
+            true,
+          ),
+        );
+        return data;
+      }
+      // Store PCM without compression. No remote library or server is needed.
+      function archive(files) {
+        const parts = [],
+          entries = [];
+        let offset = 0;
+        const header = (size) => {
+          const bytes = new Uint8Array(size),
+            view = new DataView(bytes.buffer);
+          return {
+            bytes,
+            u16: (p, n) => view.setUint16(p, n, true),
+            u32: (p, n) => view.setUint32(p, n, true),
+          };
+        };
+        for (const [filename, data] of files) {
+          const name = enc.encode(filename);
+          let crc = -1;
+          for (const b of data) {
+            crc ^= b;
+            for (let i = 0; i < 8; i++)
+              crc = (crc >>> 1) ^ (crc & 1 ? 0xedb88320 : 0);
+          }
+          const h = header(30);
+          h.u32(0, 0x04034b50);
+          h.u16(4, 20);
+          h.u16(12, 33);
+          h.u32(14, ~crc);
+          h.u32(18, data.length);
+          h.u32(22, data.length);
+          h.u16(26, name.length);
+          parts.push(h.bytes, name, data);
+          const c = header(46);
+          c.u32(0, 0x02014b50);
+          c.u16(4, 20);
+          c.bytes.set(h.bytes.slice(4), 6);
+          c.u32(42, offset);
+          entries.push(c.bytes, name);
+          offset += 30 + name.length + data.length;
+        }
+        const end = header(22);
+        end.u32(0, 0x06054b50);
+        end.u16(8, files.length);
+        end.u16(10, files.length);
+        end.u32(
+          12,
+          entries.reduce((sum, x) => sum + x.length, 0),
+        );
+        end.u32(16, offset);
+        return new Blob([...parts, ...entries, end.bytes], {
+          type: "application/zip",
+        });
+      }
+      function controls(state) {
+        stage = state;
+        const busy = ["request", "recording", "stopping"].includes(state);
+        $("record").disabled = busy && state !== "recording";
+        $("record").classList.toggle("recording", state === "recording");
+        $("recordText").textContent =
+          state === "recording" ? "Stop" : draft ? "Record again" : "Record";
+        $("keep").hidden = !draft || busy;
+        $("skip").hidden = busy;
+        $("skip").textContent = draft ? "Discard and skip" : "Skip prompt";
+        $("player").hidden = !draft || busy;
+        $("scope").hidden = !!draft && !busy;
+        $("reset").disabled = busy;
+        $("save").disabled = busy || !saved.length;
+        $("count").textContent =
+          saved.length +
+          (saved.length === 1 ? " take kept" : " takes kept") +
+          " · ZIP includes kept takes only";
+      }
+      function cleanPlayer() {
+        $("player").pause();
+        if ($("player").src) URL.revokeObjectURL($("player").src);
+        $("player").removeAttribute("src");
+      }
+      function clock(t) {
+        return t.toFixed(1) + " s";
+      }
+      function draw() {
+        const g = $("scope").getContext("2d");
+        const live = stage === "recording";
+        const t = live ? (performance.now() - start) / 1000 : 0;
+        $("timer").textContent = clock(t);
+        const data = new Float32Array(1024);
+        if (live) level.getFloatTimeDomainData(data);
+        g.clearRect(0, 0, 840, 90);
+        g.strokeStyle = live ? "#006f60" : "#b8cfc6";
+        g.lineWidth = 3;
+        g.beginPath();
+        for (let i = 0; i < 140; i++) {
+          const amp = Math.min(44, Math.abs(data[i * 7]) * 130 + 1.6);
+          g.moveTo(3 + i * 6, 45 - amp);
+          g.lineTo(3 + i * 6, 45 + amp);
+        }
+        g.stroke();
+        if (live) frame = requestAnimationFrame(draw);
+      }
+      function show() {
+        cleanPlayer();
+        draft = null;
+        controls("idle");
+        draw();
+        const done = index === prompts.length;
+        $("progress").max = prompts.length;
+        $("progress").value = index;
+        $("take").hidden = done;
+        $("position").textContent = done
+          ? "Complete"
+          : "Round " +
+            prompts[index].round +
+            " of 2 · Prompt " +
+            (index + 1) +
+            " of " +
+            prompts.length;
+        $("phrase").textContent = done
+          ? "Session complete."
+          : prompts[index].prompt;
+        $("phrase").focus();
+        $("status").textContent = "Ready to record";
+        $("help").textContent = done
+          ? "Save the takes you want to keep. Only share them for purposes you have agreed to."
+          : "Allow microphone access when ready. Record in a quiet place. Each take stops after 20 seconds.";
+        $("notice").textContent = "";
+      }
+      function release() {
+        clearTimeout(timeout);
+        cancelAnimationFrame(frame);
+        stream?.getTracks().forEach((t) => t.stop());
+        stream = null;
+        node?.disconnect();
+        node = null;
+        if (ctx) ctx.close().catch(() => {});
+        ctx = null;
+      }
+      function fail(message) {
+        release();
+        controls("idle");
+        $("notice").textContent = message;
+        $("status").textContent = draft ? "Review take" : "Ready to record";
+      }
+      function stop() {
+        if (stage !== "recording") return;
+        controls("stopping");
+        clearTimeout(timeout);
+        node.port.postMessage("finish");
+        timeout = setTimeout(
+          () => fail("Capture stopped. Please try again."),
+          3000,
+        );
+      }
+      async function capture() {
+        if (stage === "recording") {
+          stop();
+          return;
+        }
+        if (stage !== "idle") return;
+        $("player").pause();
+        $("notice").textContent = "";
+        controls("request");
+        $("status").textContent = "Waiting for microphone";
+        try {
+          ctx = new AudioContext();
+          await ctx.resume();
+          stream = await navigator.mediaDevices.getUserMedia({
+            audio: {
+              channelCount: 1,
+              echoCancellation: false,
+              noiseSuppression: false,
+              autoGainControl: false,
+            },
+          });
+          const script = `class Capture extends AudioWorkletProcessor{
+      constructor(){super();this.pcm=new Float32Array(20*sampleRate);this.n=0;this.port.onmessage=()=>this.finish();}
+      finish(){if(!this.pcm)return;const samples=this.pcm.slice(0,this.n);this.pcm=null;this.port.postMessage(samples,[samples.buffer]);}
+      process(inputs){if(!this.pcm)return false;const x=inputs[0][0];if(x){const n=Math.min(x.length,this.pcm.length-this.n);this.pcm.set(x.subarray(0,n),this.n);this.n+=n;if(this.n===this.pcm.length)this.finish();}return !!this.pcm;}
+    }registerProcessor('capture',Capture);`;
+          const url =
+            "data:text/javascript;charset=utf-8," + encodeURIComponent(script);
+          await ctx.audioWorklet.addModule(url);
+          const source = ctx.createMediaStreamSource(stream);
+          level = ctx.createAnalyser();
+          level.fftSize = 1024;
+          source.connect(level);
+          node = new AudioWorkletNode(ctx, "capture");
+          const current = node;
+          const rate = ctx.sampleRate;
+          node.port.onmessage = (e) => {
+            if (current !== node) return;
+            release();
+            const pcm = e.data;
+            if (!pcm.length) {
+              fail("No sound arrived. Try a different microphone.");
+              return;
+            }
+            let peak = 0;
+            for (const x of pcm) peak = Math.max(peak, Math.abs(x));
+            cleanPlayer();
+            draft = {
+              ...prompts[index],
+              rate,
+              frames: pcm.length,
+              bytes: wav(pcm, rate),
+            };
+            $("player").src = URL.createObjectURL(
+              new Blob([draft.bytes], { type: "audio/wav" }),
+            );
+            $("status").textContent = "Review take";
+            $("timer").textContent = clock(pcm.length / rate);
+            $("notice").textContent =
+              peak < 0.01
+                ? "Very quiet audio. Check your microphone."
+                : peak >= 0.999
+                  ? "The input reached its limit. Try a lower level."
+                  : "";
+            controls("idle");
+          };
+          node.onprocessorerror = () => {
+            if (current === node) fail("The recorder stopped. Try again.");
+          };
+          source.connect(node);
+          node.connect(ctx.destination);
+          controls("recording");
+          $("status").textContent = "Recording";
+          start = performance.now();
+          draw();
+          timeout = setTimeout(stop, 20000);
+        } catch (error) {
+          fail(
+            "The recorder could not start. Open this file in a desktop browser and allow microphone access. " +
+              error.message,
+          );
+        }
+      }
+      for (const [key, item] of Object.entries(studies))
+        $("study").add(new Option(item.name, key));
+      $("study").onchange = () => {
+        $("size").textContent =
+          studies[$("study").value].prompts.length + " prompts · 2 rounds";
+      };
+      $("study").onchange();
+      $("setup").onsubmit = (e) => {
+        e.preventDefault();
+        study = $("study").value;
+        prompts = [1, 2].flatMap((round) =>
+          shuffled(studies[study].prompts).map((x) => ({ ...x, round })),
+        );
+        index = 0;
+        saved = [];
+        dirty = false;
+        $("intro").hidden = true;
+        $("session").hidden = false;
+        $("studyName").textContent = studies[study].name;
+        show();
+      };
+      $("record").onclick = capture;
+      $("skip").onclick = () => {
+        index++;
+        show();
+      };
+      $("keep").onclick = () => {
+        saved.push(draft);
+        dirty = true;
+        index++;
+        show();
+      };
+      $("save").onclick = () => {
+        const files = saved.map((d) => [
+          d.id + "-" + d.round + ".wav",
+          d.bytes,
+        ]);
+        const manifest = {
+          version: 1,
+          study,
+          takes: saved.map(({ id, round, rate, frames }) => ({
+            id,
+            round,
+            rate,
+            frames,
+          })),
+        };
+        files.push([
+          "manifest.json",
+          enc.encode(JSON.stringify(manifest, null, 2)),
+        ]);
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(archive(files));
+        link.download = "openpron-" + study + ".zip";
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+        dirty = false;
+      };
+      $("reset").onclick = () => {
+        if ((dirty || draft) && !confirm("Discard all unsaved takes?")) return;
+        cleanPlayer();
+        saved = [];
+        draft = null;
+        dirty = false;
+        $("session").hidden = true;
+        $("intro").hidden = false;
+        $("study").focus();
+      };
+      window.addEventListener("beforeunload", (e) => {
+        if (dirty || draft || stage !== "idle") {
+          e.preventDefault();
+          e.returnValue = true;
+        }
+      });
+      window.addEventListener("pagehide", release);
+    </script>
+  </body>
+</html>

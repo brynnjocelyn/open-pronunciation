@@ -151,3 +151,67 @@
 {"id": "train-0151", "category": "technical", "word": "read", "sense": "base", "text": "I need read access to this folder.", "start": 7, "end": 11}
 {"id": "train-0152", "category": "technical", "word": "read", "sense": "base", "text": "The backup is read-only.", "start": 14, "end": 18}
 {"id": "train-0153", "category": "technical", "word": "read", "sense": "base", "text": "We read the logs every day.", "start": 3, "end": 7}
+{"id": "train-0154", "category": "grammar", "word": "read", "sense": "base", "text": "Can he read the caption?", "start": 7, "end": 11}
+{"id": "train-0155", "category": "grammar", "word": "read", "sense": "base", "text": "Does she read before breakfast?", "start": 9, "end": 13}
+{"id": "train-0156", "category": "grammar", "word": "read", "sense": "base", "text": "Would it read the signal correctly?", "start": 9, "end": 13}
+{"id": "train-0157", "category": "grammar", "word": "read", "sense": "base", "text": "Should he still read the introduction?", "start": 16, "end": 20}
+{"id": "train-0158", "category": "grammar", "word": "read", "sense": "base", "text": "They did not even read the instructions.", "start": 18, "end": 22}
+{"id": "train-0159", "category": "grammar", "word": "read", "sense": "base", "text": "Please first read the warning.", "start": 13, "end": 17}
+{"id": "train-0160", "category": "grammar", "word": "read", "sense": "past", "text": "Had they read the details before signing?", "start": 9, "end": 13}
+{"id": "train-0161", "category": "grammar", "word": "read", "sense": "past", "text": "Has he already read your reply?", "start": 15, "end": 19}
+{"id": "train-0162", "category": "grammar", "word": "read", "sense": "past", "text": "He hasn't read that chapter yet.", "start": 10, "end": 14}
+{"id": "train-0163", "category": "grammar", "word": "read", "sense": "past", "text": "They haven't yet read the draft.", "start": 17, "end": 21}
+{"id": "train-0164", "category": "grammar", "word": "read", "sense": "past", "text": "It's a much-read classic.", "start": 12, "end": 16}
+{"id": "train-0165", "category": "grammar", "word": "read", "sense": "past", "text": "I packed a well-read copy of the book.", "start": 16, "end": 20}
+{"id": "train-0166", "category": "grammar", "word": "live", "sense": "reside", "text": "How long can animals live without food?", "start": 21, "end": 25}
+{"id": "train-0167", "category": "grammar", "word": "live", "sense": "reside", "text": "Where do residents live during repairs?", "start": 19, "end": 23}
+{"id": "train-0168", "category": "grammar", "word": "live", "sense": "reside", "text": "They currently live near a lake.", "start": 15, "end": 19}
+{"id": "train-0169", "category": "grammar", "word": "live", "sense": "reside", "text": "Few trees live forever.", "start": 10, "end": 14}
+{"id": "train-0170", "category": "grammar", "word": "live", "sense": "reside", "text": "The neighbors live peacefully together.", "start": 14, "end": 18}
+{"id": "train-0171", "category": "grammar", "word": "live", "sense": "reside", "text": "We still live on the coast.", "start": 9, "end": 13}
+{"id": "train-0172", "category": "grammar", "word": "live", "sense": "active", "text": "The quartet played live on the radio.", "start": 19, "end": 23}
+{"id": "train-0173", "category": "grammar", "word": "live", "sense": "active", "text": "They sang live at the festival.", "start": 10, "end": 14}
+{"id": "train-0174", "category": "grammar", "word": "live", "sense": "active", "text": "She is performing live on Sunday.", "start": 18, "end": 22}
+{"id": "train-0175", "category": "grammar", "word": "live", "sense": "active", "text": "The station streamed live from the stadium.", "start": 21, "end": 25}
+{"id": "train-0176", "category": "technical", "word": "read", "sense": "base", "text": "The disk supports read/write operations.", "start": 18, "end": 22}
+{"id": "train-0177", "category": "technical", "word": "read", "sense": "base", "text": "This counter needs a read-modify-write loop.", "start": 21, "end": 25}
+{"id": "train-0178", "category": "technical", "word": "read", "sense": "base", "text": "The role grants read access to editors.", "start": 16, "end": 20}
+{"id": "train-0179", "category": "technical", "word": "read", "sense": "base", "text": "Both applications require read access to the same table.", "start": 26, "end": 30}
+{"id": "train-0180", "category": "technical", "word": "read", "sense": "base", "text": "We only allow read access for visitors.", "start": 14, "end": 18}
+{"id": "train-0181", "category": "technical", "word": "read", "sense": "base", "text": "The owner can grant read permission.", "start": 20, "end": 24}
+{"id": "train-0182", "category": "technical", "word": "read", "sense": "past", "text": "The metadata was read twice during startup.", "start": 17, "end": 21}
+{"id": "train-0183", "category": "technical", "word": "read", "sense": "past", "text": "The index has been read successfully.", "start": 19, "end": 23}
+{"id": "train-0184", "category": "technical", "word": "live", "sense": "active", "text": "The live dashboard updates once a second.", "start": 4, "end": 8}
+{"id": "train-0185", "category": "technical", "word": "live", "sense": "active", "text": "A live migration preserves open connections.", "start": 2, "end": 6}
+{"id": "train-0186", "category": "technical", "word": "live", "sense": "active", "text": "Inspect the live traffic before changing ports.", "start": 12, "end": 16}
+{"id": "train-0187", "category": "technical", "word": "live", "sense": "active", "text": "Keep live telemetry separate from test results.", "start": 5, "end": 9}
+{"id": "train-0188", "category": "technical", "word": "live", "sense": "active", "text": "The service goes live in March.", "start": 17, "end": 21}
+{"id": "train-0189", "category": "technical", "word": "live", "sense": "active", "text": "Configure live reload for the style sheet.", "start": 10, "end": 14}
+{"id": "train-0190", "category": "technical", "word": "live", "sense": "active", "text": "She started a live-stream from her phone.", "start": 14, "end": 18}
+{"id": "train-0191", "category": "technical", "word": "live", "sense": "active", "text": "The patch went live in two regions.", "start": 15, "end": 19}
+{"id": "train-0192", "category": "technical", "word": "record", "sense": "noun", "text": "Mark the database record as stale.", "start": 18, "end": 24}
+{"id": "train-0193", "category": "technical", "word": "record", "sense": "noun", "text": "Link each audit record to its request.", "start": 16, "end": 22}
+{"id": "train-0194", "category": "technical", "word": "use", "sense": "noun", "text": "We documented common use cases.", "start": 21, "end": 24}
+{"id": "train-0195", "category": "technical", "word": "use", "sense": "verb", "text": "The workers never use that endpoint.", "start": 18, "end": 21}
+{"id": "train-0196", "category": "technical", "word": "use", "sense": "verb", "text": "We cannot use the old protocol.", "start": 10, "end": 13}
+{"id": "train-0197", "category": "technical", "word": "close", "sense": "shut", "text": "Close any open dialogs now.", "start": 0, "end": 5}
+{"id": "train-0198", "category": "meaning", "word": "close", "sense": "near", "text": "Pay close attention to the edge.", "start": 4, "end": 9}
+{"id": "train-0199", "category": "meaning", "word": "close", "sense": "near", "text": "The chairs stood close together.", "start": 17, "end": 22}
+{"id": "train-0200", "category": "meaning", "word": "lead", "sense": "metal", "text": "The samples contained lead sulfate.", "start": 22, "end": 26}
+{"id": "train-0201", "category": "meaning", "word": "lead", "sense": "metal", "text": "Avoid lead solder when repairing these pipes.", "start": 6, "end": 10}
+{"id": "train-0202", "category": "meaning", "word": "record", "sense": "verb", "text": "Record a video of the performance.", "start": 0, "end": 6}
+{"id": "train-0203", "category": "meaning", "word": "record", "sense": "verb", "text": "Record your voice after the chime.", "start": 0, "end": 6}
+{"id": "train-0204", "category": "context", "word": "read", "sense": "base", "text": "I read the shipping report.", "start": 2, "end": 6, "previous": "This is part of my routine every morning."}
+{"id": "train-0205", "category": "context", "word": "read", "sense": "past", "text": "I read the shipping report.", "start": 2, "end": 6, "previous": "Here is what I finished yesterday."}
+{"id": "train-0206", "category": "context", "word": "read", "sense": "base", "text": "We read the log together.", "start": 3, "end": 7, "following": "This happens every night."}
+{"id": "train-0207", "category": "context", "word": "read", "sense": "past", "text": "We read the log together.", "start": 3, "end": 7, "following": "That happened last week."}
+{"id": "train-0208", "category": "context", "word": "router", "sense": "tool", "text": "They ordered a router.", "start": 15, "end": 21, "previous": "The carpenter was shaping oak."}
+{"id": "train-0209", "category": "context", "word": "router", "sense": "network", "text": "They ordered a router.", "start": 15, "end": 21, "previous": "Their network connection kept dropping."}
+{"id": "train-0210", "category": "context", "word": "bass", "sense": "music", "text": "We heard about the bass.", "start": 19, "end": 23, "following": "The band needed a new instrument."}
+{"id": "train-0211", "category": "context", "word": "bass", "sense": "fish", "text": "We heard about the bass.", "start": 19, "end": 23, "following": "The angler had released it."}
+{"id": "train-0212", "category": "context", "word": "bow", "sense": "arch", "text": "The child pointed at the bow.", "start": 25, "end": 28, "previous": "The archer had laid out her equipment."}
+{"id": "train-0213", "category": "context", "word": "bow", "sense": "bend", "text": "The child pointed at the bow.", "start": 25, "end": 28, "previous": "A ship was leaving the harbor."}
+{"id": "train-0214", "category": "context", "word": "lead", "sense": "metal", "text": "We checked the lead.", "start": 15, "end": 19, "following": "The smelter supplied the sample."}
+{"id": "train-0215", "category": "context", "word": "lead", "sense": "guide", "text": "We checked the lead.", "start": 15, "end": 19, "following": "The detective had another tip."}
+{"id": "train-0216", "category": "context", "word": "tear", "sense": "eye", "text": "I noticed a tear.", "start": 12, "end": 16, "previous": "My friend was crying."}
+{"id": "train-0217", "category": "context", "word": "tear", "sense": "rip", "text": "I noticed a tear.", "start": 12, "end": 16, "previous": "The cloth was under too much tension."}

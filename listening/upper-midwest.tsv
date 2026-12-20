@@ -1,0 +1,13 @@
+id	group	target	prompt
+M01	before-g	bag	Say bag again.
+M02	before-g	beg	Say beg again.
+M03	before-g	vague	Say vague again.
+M04	before-g	tag	Say tag again.
+M05	before-g	leg	Say leg again.
+M06	before-g	egg	Say egg again.
+M07	before-k	back	Say back again.
+M08	before-k	neck	Say neck again.
+M09	before-k	rake	Say rake again.
+M10	conversation	bag	We left the bag on the bus.
+M11	conversation	egg	The recipe calls for one egg.
+M12	conversation	vague	The directions were a little vague.

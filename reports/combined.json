@@ -2,11 +2,11 @@
   "all": {
     "rules": {
       "total": 75,
-      "correct": 71,
+      "correct": 72,
       "wrong": 0,
-      "abstained": 4,
+      "abstained": 3,
       "accuracy_when_answered": 1.0,
-      "coverage": 0.9467
+      "coverage": 0.96
     },
     "majority": {
       "total": 75,
@@ -36,11 +36,11 @@
   "dictionary": {
     "rules": {
       "total": 75,
-      "correct": 71,
+      "correct": 72,
       "wrong": 0,
-      "abstained": 4,
+      "abstained": 3,
       "accuracy_when_answered": 1.0,
-      "coverage": 0.9467
+      "coverage": 0.96
     },
     "majority": {
       "total": 75,
@@ -70,11 +70,11 @@
   "read": {
     "rules": {
       "total": 6,
-      "correct": 5,
+      "correct": 6,
       "wrong": 0,
-      "abstained": 1,
+      "abstained": 0,
       "accuracy_when_answered": 1.0,
-      "coverage": 0.8333
+      "coverage": 1.0
     },
     "majority": {
       "total": 6,
@@ -86,10 +86,10 @@
     },
     "model": {
       "total": 6,
-      "correct": 5,
-      "wrong": 1,
+      "correct": 6,
+      "wrong": 0,
       "abstained": 0,
-      "accuracy_when_answered": 0.8333,
+      "accuracy_when_answered": 1.0,
       "coverage": 1.0
     },
     "combined": {
@@ -154,10 +154,10 @@
     },
     "model": {
       "total": 4,
-      "correct": 3,
-      "wrong": 1,
+      "correct": 2,
+      "wrong": 2,
       "abstained": 0,
-      "accuracy_when_answered": 0.75,
+      "accuracy_when_answered": 0.5,
       "coverage": 1.0
     },
     "combined": {

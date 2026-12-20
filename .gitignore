@@ -11,3 +11,8 @@ assets/
 listening/private/
 *.wav
 *.mp3
+*.webm
+*.flac
+*.m4a
+*.ogg
+*.zip

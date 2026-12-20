@@ -1,12 +1,12 @@
 # English contrast corpus, version 0.2
 
-These 303 original, synthetic English examples focus on word meaning, sentence structure and technical writing.
+These 367 original, synthetic English examples focus on word meaning, sentence structure and technical writing.
 They contain no natural speech or speaker records. The labels are editorial choices generated with AI assistance.
 Independent speakers have not reviewed them. The project releases the text and annotations under [Apache 2.0](../LICENSE).
 
 | Split | Grammar | Meaning | Technical | Neighboring sentences | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Training](train.jsonl) | 30 | 46 | 55 | 22 | 153 |
+| [Training](train.jsonl) | 52 | 52 | 77 | 36 | 217 |
 | [Validation](dev.jsonl) | 15 | 23 | 27 | 10 | 75 |
 | [Test](test.jsonl) | 15 | 22 | 26 | 12 | 75 |
 

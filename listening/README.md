@@ -63,3 +63,39 @@ No human panel has evaluated this release.
 
 The [catalog index](historical.tsv) covers 193 segments from 50 catalog items in 11 states. It totals about 34 minutes.
 Run `python3 -m tools.pilot` once with local Kokoro to generate a four-pair linking-R pilot under `local/pilot/`.
+
+## Six regional studies
+
+| Study | Prompts | Contrast under study |
+| --- | ---: | --- |
+| [Boston](boston.tsv) | 12 | R after a vowel, including linking before another vowel |
+| [Baltimore](baltimore.tsv) | 20 | Vowel movement in words such as “two” with different neighboring consonants |
+| [New York City](new-york.tsv) | 12 | Short A before nasals, stops and fricatives ([research](https://www.cambridge.org/core/journals/language-variation-and-change/article/abs/aspects-of-change-in-new-york-city-english-shorta/4601F94DA82FE23D09A2F8A80EDA9DD5)) |
+| [Southern US](south.tsv) | 12 | Pin and pen with non-nasal controls ([research](https://www.cambridge.org/core/journals/journal-of-linguistic-geography/article/abs/production-and-perception-of-the-pinpen-merger/A9A252037A1BC9AE49C2B1364FF0D8BD)) |
+| [Upper Midwest](upper-midwest.tsv) | 12 | Vowels before G in bag, beg and vague ([research](https://openscholar.uga.edu/record/22803/files/WP2019_Stanley.pdf)) |
+| [Western US](west.tsv) | 12 | Cot and caught before several consonants ([research](https://openscholar.uga.edu/record/21788/files/WP2016_Stanley.pdf)) |
+
+These are elicitation prompts. They specify no required pronunciation. The study name identifies the research question, not the speaker's origin.
+No recording from these studies has entered the model.
+
+## Record locally
+
+Download `recorder.html` from the [release](https://github.com/brynnjocelyn/open-pronunciation/releases/tag/v0.2.0a2).
+Alternatively, run `python3 -m tools.recorder` at the source root to create `dist/recorder.html`.
+Open the saved HTML file directly in desktop Chromium. The GitHub preview cannot record audio.
+The page needs microphone permission and uses Web Audio. It makes no network requests.
+
+1. Choose one study and preview the first prompt. Use your usual voice.
+2. Press Record. Press Stop after the sentence. Each take has a 20-second limit.
+3. Play it back. Choose Keep, Record again or Skip.
+4. Complete two randomized rounds or stop early. Save the ZIP before closing the page.
+5. Keep the archive private. Saving a file does not grant anyone permission to use it.
+
+The ZIP contains mono 16-bit PCM WAV files and a manifest with study, prompt ID, round, sample rate and frame count.
+The page collects no name or location. Anyone with access to the audio might recognize the voice.
+Separate consent records from the audio. Never attach participant recordings to a public issue or pull request.
+
+To check a local archive, run `python3 -m tools.check_recording local/session.zip`.
+The tool checks structure, prompt IDs, WAV headers, frame counts and duration without extracting files.
+It flags takes shorter than half a second, the capture limit, low peak level and near-full-scale input.
+Listen to flagged takes. A level warning cannot establish whether speech clipped or whether someone pronounced a word correctly.

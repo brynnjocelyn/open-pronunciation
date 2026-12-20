@@ -40,6 +40,26 @@ class Tests(unittest.TestCase):
             coverage, {(w, s) for w, v in self.r.lexicon.items() for s in v}
         )
 
+    def test_all_rules_have_a_winning_example(self):
+        from tools.rulebook import rule_examples
+
+        expected = {r.id for rules in self.r.rules.values() for r in rules}
+        self.assertEqual(expected, set(rule_examples(self.r)))
+
+    def test_questions_and_repeated_targets(self):
+        text = "Did he read the page she read last night?"
+        for dialect in ("en-US", "en-GB"):
+            resolver = Resolver(dialect=dialect)
+            self.assertEqual(
+                [d.reading.sense for d in resolver.resolve(text)], ["base", "past"]
+            )
+            self.assertEqual(
+                resolver.resolve("Has she read it?")[0].reading.sense, "past"
+            )
+            self.assertEqual(
+                resolver.resolve("They now live in town.")[0].reading.sense, "reside"
+            )
+
     def test_exact_offsets(self):
         t = "🎶 Café!\n  They live here. The show is LIVE."
         ds = self.r.resolve(t)

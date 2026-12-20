@@ -1,0 +1,13 @@
+id	group	target	prompt
+S01	before-n	pin	Say pin again.
+S02	before-n	pen	Say pen again.
+S03	before-n	tin	Say tin again.
+S04	before-n	ten	Say ten again.
+S05	before-m	him	Say him again.
+S06	before-m	hem	Say hem again.
+S07	control	bit	Say bit again.
+S08	control	bet	Say bet again.
+S09	conversation	pin	She fastened the pin carefully.
+S10	conversation	pen	Please lend me a pen.
+S11	conversation	tin	The cookies came in a tin.
+S12	conversation	ten	The library opens at ten.

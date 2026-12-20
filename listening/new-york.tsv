@@ -1,0 +1,13 @@
+id	group	target	prompt
+N01	nasal	ham	Say ham again.
+N02	nasal	hand	Say hand again.
+N03	nasal	man	Say man again.
+N04	voiced-stop	bag	Say bag again.
+N05	voiced-stop	bad	Say bad again.
+N06	voiceless-stop	back	Say back again.
+N07	voiceless-stop	bat	Say bat again.
+N08	fricative	glass	Say glass again.
+N09	fricative	path	Say path again.
+N10	conversation	hand	Please raise your hand.
+N11	conversation	bag	I put the tickets in my bag.
+N12	conversation	back	We took the back road home.

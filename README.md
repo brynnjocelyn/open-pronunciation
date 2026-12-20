@@ -6,6 +6,8 @@ It also reports which rules fired and where the evidence conflicts.
 
 [Read the rule book](RULEBOOK.md) · [Explore the corpus](corpus/README.md) · [Download model weights](models/README.md) · [Run the benchmarks](BENCHMARK.md) · [Test regional speech](listening/README.md)
 
+[Roadmap](ROADMAP.md) · [Download the offline recorder](https://github.com/brynnjocelyn/open-pronunciation/releases/download/v0.2.0a2/recorder.html) · [Recording instructions](listening/README.md#record-locally)
+
 ## Hear the difference
 
 Use Python 3.10 or later. The library has no runtime dependencies and makes no network requests.
@@ -60,8 +62,8 @@ Tempo, intonation, vowel movement and voice quality still depend on the voice en
 
 ## Train and improve
 
-The core has 104 rules, 32 spellings and 59 readings. The regional table adds 20 optional words.
-The [303 synthetic examples](corpus/README.md) cover grammar, meaning, technical vocabulary and neighboring sentences.
+The core has 126 rules, 32 spellings and 59 readings. The regional table adds 20 optional words.
+The [367 synthetic examples](corpus/README.md) cover grammar, meaning, technical vocabulary and neighboring sentences.
 The optional classifier makes a choice when rules lack evidence. It can make mistakes.
 Leave it disabled for applications that require an explicit rule. Equal-priority conflicts always cause abstention.
 

@@ -2,11 +2,11 @@
   "all": {
     "rules": {
       "total": 1615,
-      "correct": 99,
+      "correct": 100,
       "wrong": 1,
-      "abstained": 1515,
-      "accuracy_when_answered": 0.99,
-      "coverage": 0.0619
+      "abstained": 1514,
+      "accuracy_when_answered": 0.9901,
+      "coverage": 0.0625
     },
     "majority": {
       "total": 1615,
@@ -18,29 +18,29 @@
     },
     "model": {
       "total": 1615,
-      "correct": 1492,
-      "wrong": 123,
+      "correct": 1493,
+      "wrong": 122,
       "abstained": 0,
-      "accuracy_when_answered": 0.9238,
+      "accuracy_when_answered": 0.9245,
       "coverage": 1.0
     },
     "combined": {
       "total": 1615,
-      "correct": 1501,
-      "wrong": 114,
+      "correct": 1503,
+      "wrong": 112,
       "abstained": 0,
-      "accuracy_when_answered": 0.9294,
+      "accuracy_when_answered": 0.9307,
       "coverage": 1.0
     }
   },
   "dictionary": {
     "rules": {
       "total": 260,
-      "correct": 99,
+      "correct": 100,
       "wrong": 1,
-      "abstained": 160,
-      "accuracy_when_answered": 0.99,
-      "coverage": 0.3846
+      "abstained": 159,
+      "accuracy_when_answered": 0.9901,
+      "coverage": 0.3885
     },
     "majority": {
       "total": 260,
@@ -52,18 +52,18 @@
     },
     "model": {
       "total": 260,
-      "correct": 229,
-      "wrong": 31,
+      "correct": 230,
+      "wrong": 30,
       "abstained": 0,
-      "accuracy_when_answered": 0.8808,
+      "accuracy_when_answered": 0.8846,
       "coverage": 1.0
     },
     "combined": {
       "total": 260,
-      "correct": 238,
-      "wrong": 22,
+      "correct": 240,
+      "wrong": 20,
       "abstained": 0,
-      "accuracy_when_answered": 0.9154,
+      "accuracy_when_answered": 0.9231,
       "coverage": 1.0
     }
   },
@@ -120,18 +120,18 @@
     },
     "model": {
       "total": 10,
-      "correct": 9,
-      "wrong": 1,
+      "correct": 10,
+      "wrong": 0,
       "abstained": 0,
-      "accuracy_when_answered": 0.9,
+      "accuracy_when_answered": 1.0,
       "coverage": 1.0
     },
     "combined": {
       "total": 10,
-      "correct": 9,
-      "wrong": 1,
+      "correct": 10,
+      "wrong": 0,
       "abstained": 0,
-      "accuracy_when_answered": 0.9,
+      "accuracy_when_answered": 1.0,
       "coverage": 1.0
     }
   },
@@ -154,18 +154,18 @@
     },
     "model": {
       "total": 10,
-      "correct": 6,
-      "wrong": 4,
+      "correct": 5,
+      "wrong": 5,
       "abstained": 0,
-      "accuracy_when_answered": 0.6,
+      "accuracy_when_answered": 0.5,
       "coverage": 1.0
     },
     "combined": {
       "total": 10,
-      "correct": 6,
-      "wrong": 4,
+      "correct": 5,
+      "wrong": 5,
       "abstained": 0,
-      "accuracy_when_answered": 0.6,
+      "accuracy_when_answered": 0.5,
       "coverage": 1.0
     }
   },
@@ -188,10 +188,10 @@
     },
     "model": {
       "total": 10,
-      "correct": 10,
-      "wrong": 0,
+      "correct": 9,
+      "wrong": 1,
       "abstained": 0,
-      "accuracy_when_answered": 1.0,
+      "accuracy_when_answered": 0.9,
       "coverage": 1.0
     },
     "combined": {
@@ -444,11 +444,11 @@
   "live": {
     "rules": {
       "total": 10,
-      "correct": 5,
+      "correct": 6,
       "wrong": 0,
-      "abstained": 5,
+      "abstained": 4,
       "accuracy_when_answered": 1.0,
-      "coverage": 0.5
+      "coverage": 0.6
     },
     "majority": {
       "total": 10,
@@ -460,18 +460,18 @@
     },
     "model": {
       "total": 10,
-      "correct": 8,
-      "wrong": 2,
-      "abstained": 0,
-      "accuracy_when_answered": 0.8,
-      "coverage": 1.0
-    },
-    "combined": {
-      "total": 10,
       "correct": 9,
       "wrong": 1,
       "abstained": 0,
       "accuracy_when_answered": 0.9,
+      "coverage": 1.0
+    },
+    "combined": {
+      "total": 10,
+      "correct": 10,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy_when_answered": 1.0,
       "coverage": 1.0
     }
   },
@@ -664,18 +664,18 @@
     },
     "model": {
       "total": 13,
-      "correct": 8,
-      "wrong": 5,
-      "abstained": 0,
-      "accuracy_when_answered": 0.6154,
-      "coverage": 1.0
-    },
-    "combined": {
-      "total": 13,
       "correct": 9,
       "wrong": 4,
       "abstained": 0,
       "accuracy_when_answered": 0.6923,
+      "coverage": 1.0
+    },
+    "combined": {
+      "total": 13,
+      "correct": 10,
+      "wrong": 3,
+      "abstained": 0,
+      "accuracy_when_answered": 0.7692,
       "coverage": 1.0
     }
   },
@@ -834,18 +834,18 @@
     },
     "model": {
       "total": 10,
-      "correct": 9,
-      "wrong": 1,
+      "correct": 8,
+      "wrong": 2,
       "abstained": 0,
-      "accuracy_when_answered": 0.9,
+      "accuracy_when_answered": 0.8,
       "coverage": 1.0
     },
     "combined": {
       "total": 10,
-      "correct": 9,
-      "wrong": 1,
+      "correct": 8,
+      "wrong": 2,
       "abstained": 0,
-      "accuracy_when_answered": 0.9,
+      "accuracy_when_answered": 0.8,
       "coverage": 1.0
     }
   },
@@ -868,18 +868,18 @@
     },
     "model": {
       "total": 10,
-      "correct": 9,
-      "wrong": 1,
+      "correct": 10,
+      "wrong": 0,
       "abstained": 0,
-      "accuracy_when_answered": 0.9,
+      "accuracy_when_answered": 1.0,
       "coverage": 1.0
     },
     "combined": {
       "total": 10,
-      "correct": 9,
-      "wrong": 1,
+      "correct": 10,
+      "wrong": 0,
       "abstained": 0,
-      "accuracy_when_answered": 0.9,
+      "accuracy_when_answered": 1.0,
       "coverage": 1.0
     }
   },
